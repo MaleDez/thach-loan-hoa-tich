@@ -87,7 +87,7 @@ export default function EventSection() {
             </span>
             <span className="hidden text-[#5A6D8C] sm:inline">•</span>
             <span className="inline-flex items-center gap-1.5 uppercase tracking-wide">
-              <MapPin className="h-3.5 w-3.5 text-[#CA431C]" />
+              <MapPin className="h-3.5 w-3.5 text-[#007889]" />
               {EVENT_CONFIG.location}
             </span>
           </div>
