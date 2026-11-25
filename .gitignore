@@ -16,3 +16,6 @@ pnpm-debug.log*
 .env.*.local
 .DS_Store
 Thumbs.db
+
+# Raw print source files (kept local, only optimized free preview pages are in public/)
+*TLHT/
