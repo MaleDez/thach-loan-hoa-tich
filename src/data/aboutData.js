@@ -134,7 +134,7 @@ export const ABOUT_PARTNERS = {
   items: [
     { name: 'Đình Minh Hương', sub: 'Tư liệu di sản' },
     { name: 'Hội quán Tuệ Thành', sub: 'Chùa Bà Thiên Hậu • Quận 5' },
-    { name: 'Đồ Ngạn - Sài Gòn xưa', sub: 'Tư liệu tham khảo' },
+    { name: 'Đề Ngạn - Sài Gòn xưa', sub: 'Tư liệu tham khảo' },
     { name: 'Bảo tàng Lịch sử', sub: 'Tài liệu nghiên cứu văn hóa' },
     { name: 'Bảo tàng Mỹ thuật', sub: 'Cảm hứng trưng bày tạo hình' },
   ],
