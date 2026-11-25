@@ -108,7 +108,7 @@ export default function EventSection() {
             >
               <span
                 className={`font-display text-3xl font-bold tabular-nums sm:text-4xl ${
-                  block.accent ? 'text-[#007889]' : 'text-[#0F1D3A]'
+                  block.accent ? 'text-[#007889]' : 'text-[#CA431C]'
                 }`}
               >
                 {block.value}
@@ -128,7 +128,7 @@ export default function EventSection() {
           transition={{ duration: 0.55, delay: 0.18 }}
           className="card-ceramic-shadow mx-auto mt-8 max-w-xl rounded-2xl border border-[#DFD2B4] bg-[#FAF5E6] px-6 py-7 sm:px-8"
         >
-          <h3 className="font-display text-lg font-bold text-[#0F1D3A] sm:text-xl">
+          <h3 className="font-display text-lg font-bold text-[#CA431C] sm:text-xl">
             {EVENT_CONFIG.formTitle}
           </h3>
           <p className="mx-auto mt-1.5 max-w-md text-xs leading-relaxed text-[#263754]">
