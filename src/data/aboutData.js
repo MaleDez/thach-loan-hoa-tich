@@ -4,7 +4,7 @@ export const ABOUT_HERO = {
   titlePrefix: 'Về Dự Án',
   titleHighlight: 'Thạch Loan Hoa Tích',
   description:
-    'Hành trình số hóa & đánh thức linh hồn tiểu tượng gốm trên mái các hội quán Nam Bộ qua kỹ thuật cắt giấy pop-up thủ công và công nghệ tương tác thực tế tăng cường (AR).',
+    'Hành trình số hóa & đánh thức linh hồn tiếu tượng gốm trên mái các hội quán Nam Bộ qua kỹ thuật cắt giấy pop-up thủ công và công nghệ tương tác thực tế tăng cường (AR).',
   stats: [
     {
       value: '16',
@@ -24,7 +24,7 @@ export const ABOUT_HERO = {
     {
       value: '300+',
       label: 'GIỜ PHỤC DỰNG HÌNH',
-      desc: 'Minh họa chi tiết tiểu tượng và tối ưu hóa mô hình 3D chuẩn PBR',
+      desc: 'Minh họa chi tiết tiếu tượng và tối ưu hóa mô hình 3D chuẩn PBR',
     },
   ],
 };
@@ -32,7 +32,7 @@ export const ABOUT_HERO = {
 export const ABOUT_STORY = {
   eyebrow: 'BỐI CẢNH LỊCH SỬ & NỖI TRĂN TRỞ DI SẢN',
   heading:
-    'Khi những tiểu tượng trên nóc miếu cần được chạm đến sau hơn hàng trăm năm',
+    'Khi những tiếu tượng trên nóc miếu cần được chạm đến sau hơn hàng trăm năm',
   cardTitle: 'Di sản giữa nắng mưa Sài Gòn — Chợ Lớn',
   paragraphs: [
     'Từ cuối thế kỷ XIX, những người thợ tài hoa của các lò gốm danh tiếng vùng Cây Mai (Chợ Lớn), và Bửu Long (Biên Hòa) đã nắn tỉa từng khối đất sét, phủ lớp men xanh ngọc, vàng hổ phách làm nên bộ cấp dựng trên những quần thể kiến trúc sống động trên bờ nóc các hội quán người Hoa như Nghĩa An (Chùa Ông), Tuệ Thành (Chùa Bà Thiên Hậu), Minh Hương Gia Thạnh...',
@@ -66,7 +66,7 @@ export const ABOUT_PILLARS = {
       title: 'Nghiên cứu di sản',
       accent: 'terracotta',
       description:
-        'Khảo sát thực địa, đo đạc quang học (tele-photo), đối sánh với tư liệu Hán Nôm, định hình từng bộ tiểu tượng quen, quen thuộc như bát tiên, lưỡng long tranh châu hay trích đoạn tuồng cổ trước khi phác họa bản vẽ 2D.',
+        'Khảo sát thực địa, đo đạc quang học (tele-photo), đối sánh với tư liệu Hán Nôm, định hình từng bộ tiếu tượng quen, quen thuộc như bát tiên, lưỡng long tranh châu hay trích đoạn tuồng cổ trước khi phác họa bản vẽ 2D.',
       metaLabel: 'DỮ LIỆU KẾT CHỈ DẪN',
       metaValue:
         'TÀI LIỆU KHẢO SÁT THỰC ĐỊA CÁC HỘI QUÁN NGƯỜI HOA NAM BỘ, HỒ SƠ ĐIỂN TÍCH VÀ NGUYÊN MẪU GỐM THẠCH LOAN - CÂY MAI.',
@@ -88,7 +88,7 @@ export const ABOUT_PILLARS = {
       title: 'Trải nghiệm AR 3D',
       accent: 'heritage',
       description:
-        'Số hóa các quần thể tiểu tượng ra không gian thực hội quán thành mô hình 3D trực quan, từ nhận diện mã hình ảnh bằng camera trên mọi phiên bản máy. Độc giả sẽ là người quan sát phẩm vật ở mọi góc độ ngay trên điện thoại.',
+        'Số hóa các quần thể tiếu tượng ra không gian thực hội quán thành mô hình 3D trực quan, từ nhận diện mã hình ảnh bằng camera trên mọi phiên bản máy. Độc giả sẽ là người quan sát phẩm vật ở mọi góc độ ngay trên điện thoại.',
       metaLabel: 'CÔNG NGHỆ TƯƠNG TÁC',
       metaValue:
         'QUÉT MÃ QR TRỰC TIẾP TRÊN TRÌNH DUYỆT (WEBGL / AR), HỖ TRỢ ÂM THANH THUYẾT MINH SONG NGỮ.',
@@ -116,7 +116,7 @@ export const ABOUT_TEAM = {
     {
       role: 'THÀNH VIÊN',
       name: 'Nguyễn Thị Kim Ngân',
-      bio: 'Dựng mô hình tiểu tượng 3D, tối ưu chất liệu men gốm và phát triển trải nghiệm quét AR tích hợp qua mã QR.',
+      bio: 'Dựng mô hình tiếu tượng 3D, tối ưu chất liệu men gốm và phát triển trải nghiệm quét AR tích hợp qua mã QR.',
       image: '/assets/about/team-craft.jpg',
     },
     {

@@ -19,7 +19,7 @@ export const HERO_DATA = {
   eyebrow: 'KỲ QUAN GỐM CỔ NAM BỘ TÁI KHỞI SẮC',
   title: 'Thạch Loan Hoa Tích',
   description:
-    'Đánh thức linh hồn tiểu tượng gốm trên nóc các hội quán cổ kính của người Hoa Nam Bộ qua từng lớp giấy Pop-up thủ công đa tầng và không gian AR sống động.',
+    'Đánh thức linh hồn tiếu tượng gốm trên nóc các hội quán cổ kính của người Hoa Nam Bộ qua từng lớp giấy Pop-up thủ công đa tầng và không gian AR sống động.',
   primaryCta: {
     label: 'ĐẶT SÁCH TRƯỚC — GIẢM 20%',
     targetId: 'versions',
@@ -48,7 +48,7 @@ export const HERO_DATA = {
       id: 'ar-mode',
       title: 'AR Mode tương tác',
       description:
-        'Quét mã để hiển thị mô hình tiểu tượng và nghe thuyết minh lồng tiếng',
+        'Quét mã để hiển thị mô hình tiếu tượng và nghe thuyết minh lồng tiếng',
       position: 'bottom-left',
       badge: 'Sẵn sàng',
     },
@@ -81,7 +81,7 @@ export const EVENT_CONFIG = {
 
 export const FOOTER_DATA = {
   description:
-    'Nhằm kế thừa và bảo tồn nghệ thuật tiểu tượng gốm, ấn phẩm Pop-up thủ công kết hợp thực tế tăng cường (AR) tái hiện sinh động nghệ thuật tiểu tượng gốm Thạch Loan trên nóc các hội quán cổ kính Nam Bộ.',
+    'Nhằm kế thừa và bảo tồn nghệ thuật tiếu tượng gốm, ấn phẩm Pop-up thủ công kết hợp thực tế tăng cường (AR) tái hiện sinh động nghệ thuật tiếu tượng gốm Thạch Loan trên nóc các hội quán cổ kính Nam Bộ.',
   exploreLinks: [
     { label: 'Trang chủ', path: '/' },
     { label: 'Đọc thử ấn phẩm', path: '/preview' },

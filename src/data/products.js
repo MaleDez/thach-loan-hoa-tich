@@ -52,7 +52,7 @@ export const PRODUCTS = [
     gifts: [
       {
         title: 'Bộ 05 bookmark',
-        desc: 'Ký họa phong tuyến & đường màu sơn từ tiểu tượng cổ điển.',
+        desc: 'Ký họa phong tuyến & đường màu sơn từ tiếu tượng cổ điển.',
       },
       {
         title: 'Bộ 05 postcard',
@@ -174,10 +174,10 @@ export const ADDON_PRODUCTS = [
     shopDesc:
       'Điêu khắc thủ công mô phỏng men ngọc, lam Cây Mai Chợ Lớn.',
     shortDesc:
-      'Bộ tiểu tượng trang trí bàn làm việc mô phỏng sắc men ngọc, vàng hổ phách và lam cổ của gốm Cây Mai.',
+      'Bộ tiếu tượng trang trí bàn làm việc mô phỏng sắc men ngọc, vàng hổ phách và lam cổ của gốm Cây Mai.',
     specs: [
       { label: 'Chất liệu', value: 'Gốm tráng men thủ công nung nhiệt cao' },
-      { label: 'Bộ gồm', value: '02 tiểu tượng lân & hộ pháp thu nhỏ' },
+      { label: 'Bộ gồm', value: '02 tiếu tượng lân & hộ pháp thu nhỏ' },
     ],
     features: [
       'Phục chế sắc men xanh ngọc lục bảo và vàng lưu ly truyền thống',

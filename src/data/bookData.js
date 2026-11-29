@@ -110,7 +110,7 @@ export const VALUE_CARDS = [
     id: 'popup-structure',
     title: 'CẤU TRÚC CÁC TẦNG NẾP GẤP',
     description:
-      'Pop-up V-fold và cấu trúc đường hầm xếp lớp, tái hiện sống động chiều sâu kiến trúc hội quán và các quần thể tiểu tượng.',
+      'Pop-up V-fold và cấu trúc đường hầm xếp lớp, tái hiện sống động chiều sâu kiến trúc hội quán và các quần thể tiếu tượng.',
   },
   {
     id: 'web-ar',
