@@ -13,6 +13,7 @@ import {
   ScrollText,
   ShoppingCart,
   Sparkles,
+  UserRound,
   Users,
 } from 'lucide-react';
 import BreadcrumbBar from '../components/BreadcrumbBar';
@@ -58,7 +59,7 @@ export default function AboutPage() {
         rightContent={
           <span className="inline-flex items-center gap-2 font-medium text-[#263754]">
             <span className="h-2 w-2 rounded-full bg-[#CA431C]" />
-            Hồ sơ dự án • Niên khóa 2022 - 2026
+            Hồ sơ dự án • Di sản Văn hóa Nam Bộ
           </span>
         }
       />
@@ -340,12 +341,25 @@ export default function AboutPage() {
                 transition={{ duration: 0.5, delay: idx * 0.08 }}
                 className="group card-ceramic-shadow overflow-hidden rounded-2xl border border-[#E5D7BA] bg-[#FAF5E6] p-3.5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
               >
-                <div className="overflow-hidden rounded-xl bg-[#E7DCC0]">
-                  <img
-                    src={member.image}
-                    alt={`${member.name} - ${member.role}`}
-                    className="aspect-square w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
+                <div className="overflow-hidden rounded-xl bg-[#EFE5CC]">
+                  {member.image ? (
+                    <img
+                      src={member.image}
+                      alt={`${member.name} - ${member.role}`}
+                      className="aspect-square w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  ) : (
+                    <div className="flex aspect-square w-full flex-col items-center justify-center bg-gradient-to-br from-[#F5EBD4] to-[#EAE0C6] p-4 text-center">
+                      <div className="flex h-full w-full flex-col items-center justify-center rounded-lg border border-dashed border-[#007889]/30 bg-white/35">
+                        <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#007889]/10 text-[#007889]/70">
+                          <UserRound className="h-7 w-7" />
+                        </div>
+                        <p className="mt-2.5 text-[11px] font-semibold text-[#3B4E6E]">
+                          Chưa cập nhật ảnh
+                        </p>
+                      </div>
+                    </div>
+                  )}
                 </div>
                 <div className="px-1 pt-4 pb-1">
                   <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#007889]">
@@ -404,11 +418,23 @@ export default function AboutPage() {
             transition={{ duration: 0.55 }}
             className="relative mt-14 overflow-hidden rounded-3xl border border-[#DEC99A] bg-gradient-to-br from-[#F4E7C8] via-[#EFE0BC] to-[#E9D3A3] p-8 sm:p-12"
           >
-            {/* Subtle temple silhouette watermark */}
-            <Landmark
-              className="pointer-events-none absolute -right-8 -bottom-8 h-56 w-56 text-[#CA431C]/10"
+            {/* Atmospheric Pop-up book image fading smoothly into the warm background */}
+            <div
               aria-hidden="true"
-            />
+              className="pointer-events-none absolute inset-y-0 right-0 w-full md:w-[56%]"
+              style={{
+                maskImage:
+                  'linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.55) 32%, rgba(0, 0, 0, 1) 72%, rgba(0, 0, 0, 1) 100%)',
+                WebkitMaskImage:
+                  'linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.55) 32%, rgba(0, 0, 0, 1) 72%, rgba(0, 0, 0, 1) 100%)',
+              }}
+            >
+              <img
+                src="/assets/book/hero-popup-book.jpg"
+                alt=""
+                className="h-full w-full object-cover object-center opacity-45 md:opacity-90"
+              />
+            </div>
 
             <div className="relative z-10 max-w-2xl">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#D4B47A] bg-[#FAF5E6]/85 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-[#CA431C]">

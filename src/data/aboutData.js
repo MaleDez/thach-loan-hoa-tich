@@ -41,8 +41,8 @@ export const ABOUT_STORY = {
   ctaLabel: 'Tìm hiểu chiều sâu cơ học mẫu vật và bí mật sắc men',
   photos: [
     {
-      src: '/assets/about/roof-nghia-an.jpg',
-      caption: 'Nóc Hội Quán Nghĩa An • Niên Đại 1902',
+      src: '/assets/about/roof-tue-thanh.jpg',
+      caption: 'Hội Quán Tuệ Thành • Chùa Bà Thiên Hậu',
     },
     {
       src: '/assets/about/detail-thien-hau.jpg',
@@ -102,28 +102,28 @@ export const ABOUT_TEAM = {
   subheading: 'BAN CHỦ NHIỆM DỰ ÁN & ĐỘI NGŨ THỰC HIỆN TRỰC TIẾP',
   members: [
     {
-      role: 'GIẢNG VIÊN HƯỚNG DẪN',
+      role: 'CỐ VẤN CHUYÊN MÔN',
       name: 'Đào Lê Dung',
-      bio: 'Định hướng nghiên cứu, cố vấn chuyên môn học thuật và đồng hành xuyên suốt quá trình hoàn thiện ấn phẩm.',
-      image: '/assets/about/team-research.jpg',
+      bio: 'Định hướng nghiên cứu văn hóa, cố vấn chuyên môn di sản và đồng hành xuyên suốt quá trình hoàn thiện ấn phẩm.',
+      image: null,
     },
     {
-      role: 'NHÓM TRƯỞNG',
+      role: 'CHỦ NHIỆM DỰ ÁN',
       name: 'Trần Hoài Nam',
       bio: 'Điều phối dự án, nghiên cứu cấu trúc gập nổi 3D, định hướng tạo dáng và hoàn thiện nghệ thuật tiểu bản.',
-      image: '/assets/about/team-leader.jpg',
+      image: null,
     },
     {
-      role: 'THÀNH VIÊN',
+      role: 'CHUYÊN VIÊN 3D & AR',
       name: 'Nguyễn Thị Kim Ngân',
       bio: 'Dựng mô hình tiếu tượng 3D, tối ưu chất liệu men gốm và phát triển trải nghiệm quét AR tích hợp qua mã QR.',
-      image: '/assets/about/team-craft.jpg',
+      image: null,
     },
     {
-      role: 'THÀNH VIÊN',
+      role: 'HỌA SĨ MINH HỌA & DÀN TRANG',
       name: 'Nguyễn Thị Mỹ Kim',
       bio: 'Phát triển phong cách minh họa 2D/3D hệ thống đồ họa (typography) và dàn trang chi tiết cho ấn phẩm.',
-      image: '/assets/book/hero-popup-book.jpg',
+      image: null,
     },
   ],
 };
