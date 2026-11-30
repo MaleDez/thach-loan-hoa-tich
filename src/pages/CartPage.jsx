@@ -329,7 +329,7 @@ export default function CartPage() {
                 </Link>
               </div>
 
-              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {ADDON_PRODUCTS.map((addon) => (
                   <div
                     key={addon.id}

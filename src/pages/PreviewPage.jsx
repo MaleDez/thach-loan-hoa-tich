@@ -165,8 +165,9 @@ export default function PreviewPage() {
             <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#008A98]">
               ĐỌC THỬ ẤN PHẨM TƯƠNG TÁC
             </p>
-            <h1 className="mt-1.5 font-display text-2xl font-bold leading-tight text-[#C94420] sm:text-4xl">
-              {BOOK_META.introTitle}
+            <h1 className="mt-1.5 font-display text-2xl font-bold leading-tight text-balance text-[#C94420] sm:text-4xl">
+              Trải nghiệm đọc thử và tương tác với{' '}
+              <span className="whitespace-nowrap">ấn bản</span>
             </h1>
             <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-sm">
               {BOOK_META.introDescription}

@@ -78,12 +78,7 @@ export default function AboutPage() {
             transition={{ duration: 0.55 }}
             className="max-w-3xl"
           >
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#E5C996] bg-[#F5E6C4] px-3.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[#CA431C]">
-              <Sparkles className="h-3 w-3 text-[#CA431C]" />
-              <span>{ABOUT_HERO.badge}</span>
-            </div>
-
-            <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#CA431C]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#CA431C]">
               {ABOUT_HERO.eyebrow}
             </p>
 
@@ -177,7 +172,7 @@ export default function AboutPage() {
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#CA431C]/12 text-[#CA431C]">
                   <Landmark className="h-5 w-5" />
                 </div>
-                <h3 className="mt-4 font-display text-xl font-bold text-[#CA431C]">
+                <h3 className="mt-4 font-display text-xl font-bold text-balance text-[#CA431C]">
                   {ABOUT_STORY.cardTitle}
                 </h3>
                 <div className="mt-4 space-y-3.5 text-xs leading-relaxed text-[#0F1D3A] sm:text-[13px]">

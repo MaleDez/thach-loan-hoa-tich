@@ -286,33 +286,34 @@ const BookFlipbook = forwardRef(function BookFlipbook(
           {/* Locked Spread Modal Overlay (State B) */}
           {isOnLockedPage && (
             <div className="absolute inset-0 z-30 flex items-center justify-center rounded-xl bg-[#0F1D3A]/45 p-4 backdrop-blur-[5px]">
-              <div className="w-full max-w-md rounded-2xl border border-[#DFCEAA] bg-[#FFF8ED] p-6 text-center shadow-2xl sm:p-7">
+              <div className="w-full max-w-lg rounded-2xl border border-[#DFCEAA] bg-[#FFF8ED] p-6 text-center shadow-2xl sm:p-8">
                 <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#C94420]/12 text-[#C94420]">
                   <Lock className="h-6 w-6" />
                 </div>
 
-                <h3 className="mt-4 font-display text-xl font-bold text-[#C94420]">
-                  Bạn đã khám phá hết phần đọc thử miễn phí.
+                <h3 className="mt-4 font-display text-lg font-bold text-balance text-[#C94420] sm:text-xl">
+                  Bạn đã khám phá hết phần{' '}
+                  <span className="whitespace-nowrap">đọc thử miễn phí.</span>
                 </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-[13px]">
+                <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-balance text-[#263754] sm:text-[13px]">
                   Đặt mua Thạch Loan Hoa Tích để tiếp tục hành trình khám phá những câu chuyện di sản.
                 </p>
 
                 <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
                   <Link
                     to="/shop"
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C94420] px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-md transition-colors hover:bg-[#AA3717]"
+                    className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#C94420] px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-md transition-colors hover:bg-[#AA3717]"
                   >
-                    <ShoppingBag className="h-3.5 w-3.5" />
+                    <ShoppingBag className="h-3.5 w-3.5 shrink-0" />
                     <span>ĐẶT SÁCH NGAY</span>
                   </Link>
 
                   <button
                     type="button"
                     onClick={handleReturnToFreePreview}
-                    className="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-[#008A98] bg-white px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#008A98] transition-colors hover:bg-[#008A98] hover:text-white"
+                    className="inline-flex cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-[#008A98] bg-white px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#008A98] transition-colors hover:bg-[#008A98] hover:text-white"
                   >
-                    <ArrowLeft className="h-3.5 w-3.5" />
+                    <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
                     <span>QUAY LẠI TRANG ĐỌC THỬ</span>
                   </button>
                 </div>

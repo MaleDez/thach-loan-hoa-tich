@@ -116,7 +116,7 @@ export default function Footer() {
       <div className="relative flex min-h-[140px] items-center overflow-hidden py-8 sm:min-h-[164px]">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 opacity-45"
+          className="pointer-events-none absolute inset-0 opacity-20"
           style={{
             backgroundImage: `url(${ASSETS.footerPatternTile})`,
             backgroundRepeat: 'repeat-x',

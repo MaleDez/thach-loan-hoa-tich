@@ -71,7 +71,7 @@ export const EVENT_CONFIG = {
   title: 'Ra Mắt Sách Minh Họa',
   targetDate: '2027-01-12T09:00:00+07:00',
   displayDate: '12.01.2027',
-  location: 'TRUNG TÂM VĂN HÓA DI SẢN CHỢ LỚN, TP. HỒ CHÍ MINH',
+  location: 'TRƯỜNG ĐẠI HỌC FPT CẦN THƠ',
   formTitle: 'Đăng Ký Tham Dự Triển Lãm (Miễn Phí)',
   formSubtitle:
     'Dành cho 100 khách đăng ký sớm. Cơ hội được trải nghiệm toàn bộ sản phẩm của dự án Thạch Loan Hoa Tích.',

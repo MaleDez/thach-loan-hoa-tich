@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
-import { PROMO_CODES } from '../data/products';
+import { ALL_PRODUCTS, PROMO_CODES } from '../data/products';
 
 const STORAGE_KEY = 'tlht_cart_v1';
 const PROMO_STORAGE_KEY = 'tlht_promo_v1';
@@ -11,7 +11,20 @@ export function CartProvider({ children }) {
   const [items, setItems] = useState(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
-      return saved ? JSON.parse(saved) : [];
+      if (!saved) return [];
+      const parsed = JSON.parse(saved);
+      return Array.isArray(parsed)
+        ? parsed.map((item) => {
+            const latest = ALL_PRODUCTS.find((p) => p.id === item.id);
+            return latest
+              ? {
+                  ...item,
+                  price: latest.price,
+                  originalPrice: latest.originalPrice || latest.price,
+                }
+              : item;
+          })
+        : [];
     } catch {
       return [];
     }

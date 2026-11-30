@@ -291,8 +291,8 @@ export default function CheckoutPage() {
               <span>THỦ TỤC SƯU TẦM ẤN PHẨM SỐ HÓA</span>
             </div>
             <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-[#0F1D3A] sm:text-4xl">
-              Hoàn tất đặt trước ấn phẩm di sản{' '}
-              <span className="text-[#CA431C]">Thạch Loan Hoa Tích</span>
+              Hoàn tất đặt trước ấn phẩm di sản
+              <span className="block text-[#CA431C]">Thạch Loan Hoa Tích</span>
             </h1>
             <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-[13px]">
               Mỗi ấn bản pop-up được chế tác thủ công bằng giấy mỹ thuật bồi gắn lụa, liên kết cùng hệ sinh thái 3D AR tái hiện nguyên mẫu tiếu tượng gốm nóc Hội quán Chợ Lớn thế kỷ XIX.
