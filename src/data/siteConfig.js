@@ -21,7 +21,7 @@ export const HERO_DATA = {
   description:
     'Đánh thức linh hồn tiếu tượng gốm trên nóc các hội quán cổ kính của người Hoa Nam Bộ qua từng lớp giấy Pop-up thủ công đa tầng và không gian AR sống động.',
   primaryCta: {
-    label: 'ĐẶT SÁCH TRƯỚC — GIẢM 20%',
+    label: 'ĐẶT SÁCH TRƯỚC - GIẢM 100.000Đ',
     targetId: 'versions',
   },
   secondaryCta: {
@@ -69,12 +69,12 @@ export const STATS_DATA = [
 export const EVENT_CONFIG = {
   eyebrow: 'SỰ KIỆN VĂN HÓA ĐẶC BIỆT',
   title: 'Ra Mắt Sách Minh Họa',
-  targetDate: '2027-01-12T09:00:00+07:00',
-  displayDate: '12.01.2027',
+  targetDate: '2026-12-24T09:00:00+07:00',
+  displayDate: '24.12.2026',
   location: 'TRƯỜNG ĐẠI HỌC FPT CẦN THƠ',
   formTitle: 'Đăng Ký Tham Dự Triển Lãm (Miễn Phí)',
   formSubtitle:
-    'Dành cho 100 khách đăng ký sớm. Cơ hội được trải nghiệm toàn bộ sản phẩm của dự án Thạch Loan Hoa Tích.',
+    'Dành cho 100 khách đăng ký sớm. Cơ hội được trải nghiệm toàn bộ sản phẩm\ncủa dự án Thạch Loan Hoa Tích.',
   inputPlaceholder: 'Nhập email của bạn',
   buttonLabel: 'NHẬN VÉ',
 };

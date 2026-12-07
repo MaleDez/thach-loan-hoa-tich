@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Check, Sparkles } from 'lucide-react';
 import { PRODUCTS } from '../../data/products';
 import { useCart } from '../../context/CartContext';
+import NoBreakPopUp from '../NoBreakPopUp';
 
 export default function ProductSection() {
   const { addToCart, openDrawer } = useCart();
@@ -108,7 +109,9 @@ export default function ProductSection() {
                         <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#007889]/12 text-[#007889]">
                           <Check className="h-3 w-3 stroke-[2.5]" />
                         </span>
-                        <span>{feature}</span>
+                        <span>
+                          <NoBreakPopUp text={feature} />
+                        </span>
                       </li>
                     ))}
                   </ul>

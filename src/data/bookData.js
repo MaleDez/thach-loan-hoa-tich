@@ -131,9 +131,9 @@ export const PREVIEW_CTA = {
   description:
     'Mỗi cuốn sách hoàn thiện thủ công qua các công đoạn tỉ mỉ từ tác giả, đi kèm mã kích hoạt trải nghiệm bổ sung số hóa 3D.',
   benefits: [
-    'Trọn vẹn 64 trang minh họa thủ công & các tầng Pop-up đa lớp',
-    'Kích hoạt Web AR 3D không cần cài ứng dụng kèm thuyết minh di sản',
-    'Giấy mỹ thuật Eco-mile 300gsm chuẩn bảo tồn, giữ màu men gốm sắc nét',
-    'Kèm mã định danh bộ sưu tập & quyền tham dự triển lãm ra mắt sách',
+    'Trọn vẹn 64 trang minh họa thủ công & các tầng Pop-up đa\u00A0lớp',
+    'Kích hoạt Web AR 3D không cần cài ứng dụng kèm thuyết minh di\u00A0sản',
+    'Giấy mỹ thuật Eco-mile 300gsm chuẩn bảo tồn, giữ màu men gốm sắc\u00A0nét',
+    'Kèm mã định danh bộ sưu tập & quyền tham dự triển lãm ra\u00A0mắt\u00A0sách',
   ],
 };

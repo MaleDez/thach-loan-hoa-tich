@@ -20,22 +20,9 @@ import {
 } from 'lucide-react';
 import BreadcrumbBar from '../components/BreadcrumbBar';
 import { PRODUCTS, RELEASE_STATUS, formatVND } from '../data/products';
+import { VIETNAM_PROVINCES as CITIES } from '../data/vietnamProvinces';
 import { useCart } from '../context/CartContext';
-
-const CITIES = {
-  'TP. Hồ Chí Minh': [
-    'Quận 5 (Khu Chợ Lớn)',
-    'Quận 1',
-    'Quận 3',
-    'Quận 6',
-    'Quận 10',
-    'Quận 11',
-    'TP. Thủ Đức',
-  ],
-  'TP. Hà Nội': ['Quận Hoàn Kiếm', 'Quận Ba Đình', 'Quận Đống Đa', 'Quận Cầu Giấy'],
-  'Đồng Nai': ['TP. Biên Hòa (Làng gốm Bửu Long)', 'TP. Long Khánh'],
-  'Bình Dương': ['TP. Thủ Dầu Một', 'TP. Thuận An'],
-};
+import { sendEmailNotification } from '../utils/emailClient';
 
 const FAQS = [
   {
@@ -89,6 +76,7 @@ export default function CheckoutPage() {
     promoInfo,
     promoDiscount,
     applyPromoCode,
+    removePromoCode,
     orderNote,
     setOrderNote,
     addToCart,
@@ -137,7 +125,7 @@ export default function CheckoutPage() {
       nextErrors.phone = 'Số điện thoại liên lạc chưa hợp lệ.';
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
-      nextErrors.email = 'Vui lòng nhập email hợp lệ để nhận vé & khóa AR.';
+      nextErrors.email = 'Vui lòng nhập email hợp lệ để nhận xác nhận đơn hàng.';
     }
     if (!form.address.trim()) {
       nextErrors.address = 'Vui lòng nhập địa chỉ nhận sách chi tiết.';
@@ -158,22 +146,37 @@ export default function CheckoutPage() {
     }
 
     const orderCode = 'TLHT-2026-' + Math.floor(1000 + Math.random() * 9000);
-    const arKey =
-      'AR-' + Math.random().toString(36).substring(2, 6).toUpperCase() + '-500';
 
+    const orderSnapshot = [...items];
+    const totalSnapshot = finalTotal;
     setCompletedOrder({
       orderCode,
-      arKey,
       recipient: { ...form },
       note: orderNote,
       shippingMethod,
       paymentMethod,
-      items: [...items],
-      finalTotal,
+      items: orderSnapshot,
+      finalTotal: totalSnapshot,
     });
     clearCart();
     showToast('Đặt trước ấn phẩm mô phỏng thành công!');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    sendEmailNotification({
+      type: 'order',
+      email: form.email.trim(),
+      fullName: form.fullName.trim(),
+      phone: form.phone.trim(),
+      address: form.address.trim(),
+      district: form.district,
+      city: form.city,
+      orderCode,
+      items: orderSnapshot.map((i) => ({
+        name: i.name,
+        quantity: i.quantity,
+        price: i.price,
+      })),
+      finalTotal: totalSnapshot,
+    });
   };
 
   const handleApplyPromo = (e) => {
@@ -215,21 +218,13 @@ export default function CheckoutPage() {
               <strong>{completedOrder.recipient.fullName}</strong> đã được ghi nhận trong phiên trình diễn đồ án (không phát sinh giao dịch thật).
             </p>
 
-            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div className="mx-auto mt-6 max-w-sm">
               <div className="rounded-2xl border border-dashed border-[#007889]/40 bg-[#FAF5E6] p-4">
                 <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#007889]">
                   MÃ ĐƠN HÀNG MÔ PHỎNG
                 </p>
                 <p className="mt-1 font-display text-xl font-bold text-[#0F1D3A]">
                   {completedOrder.orderCode}
-                </p>
-              </div>
-              <div className="rounded-2xl border border-dashed border-[#CA431C]/40 bg-[#FAF5E6] p-4">
-                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#CA431C]">
-                  KHÓA KÍCH HOẠT AR 3D
-                </p>
-                <p className="mt-1 font-display text-xl font-bold text-[#0F1D3A]">
-                  {completedOrder.arKey}
                 </p>
               </div>
             </div>
@@ -360,7 +355,7 @@ export default function CheckoutPage() {
                     1
                   </span>
                   <h2 className="font-display text-lg font-bold text-[#0F1D3A]">
-                    Thông tin nhận sách &amp; kích hoạt AR
+                    Thông tin nhận sách &amp; liên hệ
                   </h2>
                 </div>
                 <span className="inline-flex items-center gap-1 rounded-full bg-[#1B3F8D]/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#1B3F8D]">
@@ -423,7 +418,7 @@ export default function CheckoutPage() {
                     htmlFor="co-email"
                     className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
                   >
-                    ĐỊA CHỈ EMAIL NHẬN VÉ TRIỂN LÃM &amp; KHÓA AR *
+                    ĐỊA CHỈ EMAIL NHẬN XÁC NHẬN ĐƠN HÀNG *
                   </label>
                   <input
                     id="co-email"
@@ -441,7 +436,7 @@ export default function CheckoutPage() {
                     <p className="mt-1 text-[11px] text-[#CA431C]">{errors.email}</p>
                   ) : (
                     <p className="mt-1 text-[10px] text-[#3B4E6E]">
-                      Mã định danh tác phẩm điện tử cùng vé VIP điện tử QR sẽ được gửi tới hòm thư ngay khi hoàn tất.
+                      Thông tin xác nhận đơn hàng sẽ được gửi tới hòm thư ngay khi hoàn tất.
                     </p>
                   )}
                 </div>
@@ -563,7 +558,7 @@ export default function CheckoutPage() {
                         Tiêu chuẩn
                       </span>
                     </div>
-                    <span className="text-[11px] font-bold text-[#2FAF8E]">
+                    <span className="text-[11px] font-bold text-[#1F8A6B]">
                       MIỄN PHÍ
                     </span>
                   </div>
@@ -862,7 +857,7 @@ export default function CheckoutPage() {
                             <Sparkles className="h-3 w-3 text-[#CA431C]" />
                             {gift}
                           </span>
-                          <span className="font-semibold text-[#007889]">
+                          <span className="font-semibold text-[#1F8A6B]">
                             Miễn phí
                           </span>
                         </li>
@@ -886,7 +881,7 @@ export default function CheckoutPage() {
                     type="text"
                     value={promoInput}
                     onChange={(e) => setPromoInput(e.target.value)}
-                    placeholder={promoInfo?.code || 'CHOLON2026'}
+                    placeholder="Nhập mã tri ân (nếu có)"
                     className="w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/75 px-3 py-2 text-xs font-semibold uppercase text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:bg-white focus:outline-none"
                   />
                   <button
@@ -897,11 +892,24 @@ export default function CheckoutPage() {
                     ÁP DỤNG
                   </button>
                 </div>
-                {promoInfo && items.length > 0 && (
-                  <p className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-[#CA431C]">
-                    <Tag className="h-3 w-3" />
-                    Hợp lệ: Mã {promoInfo.code} đã áp dụng (-
-                    {formatVND(promoDiscount)})
+                {promoInfo && items.length > 0 ? (
+                  <div className="mt-1.5 flex items-center justify-between gap-2 text-[11px] font-semibold text-[#1F8A6B]">
+                    <p className="inline-flex items-center gap-1">
+                      <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
+                      Hợp lệ: Mã {promoInfo.code} đã áp dụng (-
+                      {formatVND(promoDiscount)})
+                    </p>
+                    <button
+                      type="button"
+                      onClick={removePromoCode}
+                      className="cursor-pointer text-[#5A6D8C] underline hover:text-[#CA431C]"
+                    >
+                      Gỡ mã
+                    </button>
+                  </div>
+                ) : (
+                  <p className="mt-1.5 text-[11px] text-[#5A6D8C]">
+                    Gợi ý mã tri ân: <span className="font-semibold text-[#007889]">CHOLON2026</span>
                   </p>
                 )}
               </div>
@@ -918,14 +926,14 @@ export default function CheckoutPage() {
                   <span>Vận chuyển bảo hiểm di sản toàn quốc</span>
                   <span
                     className={`font-semibold ${
-                      shippingFee === 0 ? 'text-[#2FAF8E]' : 'text-[#0F1D3A]'
+                      shippingFee === 0 ? 'text-[#1F8A6B]' : 'text-[#0F1D3A]'
                     }`}
                   >
                     {shippingFee === 0 ? 'MIỄN PHÍ' : formatVND(shippingFee)}
                   </span>
                 </div>
                 {promoDiscount > 0 && (
-                  <div className="flex justify-between text-[#CA431C]">
+                  <div className="flex justify-between text-[#1F8A6B]">
                     <span>Ưu đãi tri ân ({promoInfo?.code})</span>
                     <span className="font-semibold">
                       -{formatVND(promoDiscount)}

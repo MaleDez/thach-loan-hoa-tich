@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Calendar, MapPin, CheckCircle2, Ticket, X } from 'lucide-react';
 import { EVENT_CONFIG } from '../../data/siteConfig';
 import { useCart } from '../../context/CartContext';
+import { sendEmailNotification } from '../../utils/emailClient';
 
 function calculateTimeLeft(targetIso) {
   const diff = new Date(targetIso).getTime() - Date.now();
@@ -48,6 +49,13 @@ export default function EventSection() {
     setTicketModal({ email: trimmed, code });
     setEmail('');
     showToast('Đăng ký tham dự triển lãm thành công!');
+    sendEmailNotification({
+      type: 'ticket',
+      email: trimmed,
+      code,
+      eventDate: EVENT_CONFIG.displayDate,
+      eventLocation: EVENT_CONFIG.location,
+    });
   };
 
   const timeBlocks = [
@@ -131,7 +139,7 @@ export default function EventSection() {
           <h3 className="font-display text-lg font-bold text-[#CA431C] sm:text-xl">
             {EVENT_CONFIG.formTitle}
           </h3>
-          <p className="mx-auto mt-1.5 max-w-md text-xs leading-relaxed text-[#263754]">
+          <p className="mx-auto mt-1.5 max-w-lg whitespace-pre-line text-xs leading-relaxed text-[#263754]">
             {EVENT_CONFIG.formSubtitle}
           </p>
 

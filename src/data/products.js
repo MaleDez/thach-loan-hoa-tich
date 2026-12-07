@@ -26,10 +26,10 @@ export const PRODUCTS = [
     fullName: 'Phiên bản cao cấp "Thạch Loan Hoa Tích"',
     edition: "Collector's Boxset",
     price: 1090000,
-    originalPrice: 1350000,
+    originalPrice: 1190000,
     priceFormatted: '1.090.000 VNĐ',
-    originalPriceFormatted: '1.350.000 VNĐ',
-    discountPercent: 19,
+    originalPriceFormatted: '1.190.000 VNĐ',
+    discountPercent: 8,
     ribbon: 'ẤN PHẨM GIỚI HẠN • 500 BẢN',
     imageBadge: 'HỘP NAM CHÂM CAO CẤP',
     image: ASSETS.limitedBoxset,
@@ -37,7 +37,7 @@ export const PRODUCTS = [
     isPrimary: true,
     ctaLabel: 'ĐẶT TRƯỚC BẢN GIỚI HẠN',
     shopDesc:
-      'Tặng kèm bộ 5 Bưu thiếp, Art Print và Bookmark được thiết kế riêng',
+      'Tặng kèm bộ 5 Postcard, 5 Art Print và 5 Bookmark thiết kế độc quyền',
     shortDesc:
       'Phiên bản hộp sưu tầm cao cấp giới hạn 500 bản đánh số, đi kèm bộ quà tặng nghệ thuật và thẻ đặc quyền AR 3D.',
     privilege: 'Đặc quyền: Chữ ký của nhóm tác giả ngay bên trong bìa sách',
@@ -68,10 +68,9 @@ export const PRODUCTS = [
       },
     ],
     features: [
-      'Giới hạn 500 bản đánh số từ 001–500',
-      'Hộp nam châm cao cấp ép kim họa tiết gốm cổ',
-      'Bộ quà tặng đi kèm: 5 Art Print, bưu thiếp & Bookmark thiết kế riêng',
-      'Trải nghiệm AR 3D mở rộng kèm thuyết minh di sản',
+      'Hộp sưu tầm cao cấp ép kim họa tiết gốm cổ, thiết kế riêng để lưu giữ ấn phẩm',
+      'Tặng kèm bộ 5 Postcard, 5 Art Print và 5 Bookmark thiết kế độc quyền',
+      'Bao gồm trọn vẹn sách Pop-up bìa cứng và trải nghiệm AR 3D của Bản tiêu chuẩn',
     ],
   },
   {
@@ -80,10 +79,10 @@ export const PRODUCTS = [
     fullName: 'Sách Pop-up "Thạch Loan Hoa Tích" Bản Tiêu Chuẩn',
     edition: 'Standard Hardcover',
     price: 345000,
-    originalPrice: 430000,
+    originalPrice: 445000,
     priceFormatted: '345.000 VNĐ',
-    originalPriceFormatted: '430.000 VNĐ',
-    discountPercent: 20,
+    originalPriceFormatted: '445.000 VNĐ',
+    discountPercent: 22,
     ribbon: null,
     imageBadge: null,
     image: ASSETS.standardHardcover,
@@ -162,8 +161,8 @@ export const ADDON_PRODUCTS = [
   },
   {
     id: 'addon-postcard',
-    name: 'Postcard',
-    fullName: 'Bộ Postcard Di Sản Chợ Lớn (Tích Hợp AR)',
+    name: 'Bộ 5 Postcard',
+    fullName: 'Bộ 5 Postcard Di Sản Chợ Lớn (Tích Hợp AR)',
     edition: 'Ấn phẩm phụ trợ',
     price: 79000,
     originalPrice: 99000,
@@ -172,9 +171,9 @@ export const ADDON_PRODUCTS = [
     image: '/assets/products/addon-postcard.jpg',
     category: 'other',
     shopDesc:
-      'Bộ bưu thiếp di sản Chợ Lớn tích hợp mã QR trải nghiệm AR 3D.',
+      'Bộ 05 postcard di sản Chợ Lớn tích hợp mã QR trải nghiệm AR 3D.',
     shortDesc:
-      'Bộ bưu thiếp sưu tầm in họa tiết tiếu tượng hội quán Nam Bộ, mặt sau tích hợp mã quét AR 3D trực tiếp.',
+      'Bộ 05 postcard sưu tầm in họa tiết tiếu tượng hội quán Nam Bộ, mặt sau tích hợp mã quét AR 3D trực tiếp.',
     specs: [
       { label: 'Kích thước', value: '10.5 × 14.8 cm (A6)' },
       { label: 'Tính năng', value: 'Tích hợp mã QR kích hoạt Web AR 3D' },

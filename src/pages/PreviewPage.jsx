@@ -20,6 +20,7 @@ import {
   ZoomOut,
 } from 'lucide-react';
 import BreadcrumbBar from '../components/BreadcrumbBar';
+import NoBreakPopUp from '../components/NoBreakPopUp';
 import BookFlipbook from '../components/preview/BookFlipbook';
 import {
   BOOK_CHAPTERS,
@@ -49,7 +50,7 @@ export default function PreviewPage() {
 
   const [currentPage, setCurrentPage] = useState(0);
   const [zoom, setZoom] = useState(1);
-  const [soundEnabled, setSoundEnabled] = useState(false); // Muted by default
+  const [soundEnabled, setSoundEnabled] = useState(true); // Sound effect enabled by default
   const [isFullscreen, setIsFullscreen] = useState(false);
 
   // Sync fullscreen state on Esc or browser exit
@@ -417,7 +418,7 @@ export default function PreviewPage() {
                   {card.title}
                 </h2>
                 <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-[13px]">
-                  {card.description}
+                  <NoBreakPopUp text={card.description} />
                 </p>
               </motion.article>
             );
@@ -480,7 +481,9 @@ export default function PreviewPage() {
                   <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#008A98]/15 text-[#008A98]">
                     <Check className="h-3 w-3 stroke-[2.5]" />
                   </span>
-                  <span>{benefit}</span>
+                  <span className="text-pretty">
+                    <NoBreakPopUp text={benefit} />
+                  </span>
                 </li>
               ))}
             </ul>

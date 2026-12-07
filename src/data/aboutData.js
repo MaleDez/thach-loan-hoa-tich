@@ -105,7 +105,7 @@ export const ABOUT_TEAM = {
       role: 'CỐ VẤN CHUYÊN MÔN',
       name: 'Đào Lê Dung',
       bio: 'Định hướng nghiên cứu văn hóa, cố vấn chuyên môn di sản và đồng hành xuyên suốt quá trình hoàn thiện ấn phẩm.',
-      image: null,
+      image: '/assets/about/team-dao-le-dung.jpg',
     },
     {
       role: 'CHỦ NHIỆM DỰ ÁN',

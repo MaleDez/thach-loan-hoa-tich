@@ -147,7 +147,7 @@ export default function ProductDetailPage() {
               <button
                 type="button"
                 onClick={() => {
-                  addToCart(product, quantity);
+                  addToCart(product, quantity, { silent: true });
                   navigate('/checkout');
                 }}
                 className="cursor-pointer rounded-full border border-[#007889] px-6 py-3 text-xs font-semibold uppercase tracking-wider text-[#007889] transition-colors hover:bg-[#007889] hover:text-white"

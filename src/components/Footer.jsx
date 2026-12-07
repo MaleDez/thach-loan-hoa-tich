@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { BadgeCheck, ArrowRight } from 'lucide-react';
 import { ASSETS, FOOTER_DATA } from '../data/siteConfig';
 import { useCart } from '../context/CartContext';
+import { sendEmailNotification } from '../utils/emailClient';
 
 export default function Footer() {
   const { showToast } = useCart();
@@ -10,13 +11,18 @@ export default function Footer() {
 
   const handleNewsletter = (e) => {
     e.preventDefault();
-    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+    const trimmed = email.trim();
+    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed);
     if (!valid) {
       showToast('Vui lòng nhập địa chỉ email hợp lệ.', 'error');
       return;
     }
     setEmail('');
     showToast('Đã đăng ký nhận Bản Tin Di Sản thành công!');
+    sendEmailNotification({
+      type: 'newsletter',
+      email: trimmed,
+    });
   };
 
   return (

@@ -30,13 +30,7 @@ export function CartProvider({ children }) {
     }
   });
 
-  const [promoCode, setPromoCode] = useState(() => {
-    try {
-      return localStorage.getItem(PROMO_STORAGE_KEY) || '';
-    } catch {
-      return '';
-    }
-  });
+  const [promoCode, setPromoCode] = useState('');
 
   const [orderNote, setOrderNote] = useState(() => {
     try {
@@ -55,7 +49,10 @@ export function CartProvider({ children }) {
     } catch {
       // Ignore storage quota errors in demo mode
     }
-  }, [items]);
+    if (items.length === 0 && promoCode) {
+      setPromoCode('');
+    }
+  }, [items, promoCode]);
 
   useEffect(() => {
     try {
@@ -89,7 +86,7 @@ export function CartProvider({ children }) {
     }, 3600);
   };
 
-  const addToCart = (product, quantity = 1) => {
+  const addToCart = (product, quantity = 1, { silent = false } = {}) => {
     setItems((prev) => {
       const existing = prev.find((item) => item.id === product.id);
       if (existing) {
@@ -114,7 +111,9 @@ export function CartProvider({ children }) {
         },
       ];
     });
-    showToast(`Đã thêm "${product.name}" vào giỏ hàng`);
+    if (!silent) {
+      showToast(`Đã thêm "${product.name}" vào giỏ hàng`);
+    }
   };
 
   const updateQuantity = (productId, delta) => {

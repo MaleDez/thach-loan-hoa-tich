@@ -436,7 +436,7 @@ export default function CartPage() {
 
                 <div className="flex items-center justify-between text-[#263754]">
                   <span>Vận chuyển bảo đảm di sản</span>
-                  <span className="font-semibold text-[#2FAF8E]">Miễn phí</span>
+                  <span className="font-semibold text-[#1F8A6B]">Miễn phí</span>
                 </div>
               </div>
 
