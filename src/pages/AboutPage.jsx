@@ -425,7 +425,7 @@ export default function AboutPage() {
               }}
             >
               <img
-                src="/assets/book/hero-popup-book.jpg"
+                src="/assets/book/hero-banner.png"
                 alt=""
                 className="h-full w-full object-cover object-center opacity-45 md:opacity-90"
               />
