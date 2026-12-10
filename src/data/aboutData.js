@@ -111,19 +111,19 @@ export const ABOUT_TEAM = {
       role: 'CHỦ NHIỆM DỰ ÁN',
       name: 'Trần Hoài Nam',
       bio: 'Điều phối dự án, nghiên cứu cấu trúc gập nổi 3D, định hướng tạo dáng và hoàn thiện nghệ thuật tiểu bản.',
-      image: null,
+      image: '/assets/about/team-hoai-nam.png?v=4',
     },
     {
       role: 'CHUYÊN VIÊN 3D & AR',
       name: 'Nguyễn Thị Kim Ngân',
       bio: 'Dựng mô hình tiếu tượng 3D, tối ưu chất liệu men gốm và phát triển trải nghiệm quét AR tích hợp qua mã QR.',
-      image: null,
+      image: '/assets/about/team-kim-ngan.png?v=4',
     },
     {
       role: 'HỌA SĨ MINH HỌA & DÀN TRANG',
       name: 'Nguyễn Thị Mỹ Kim',
       bio: 'Phát triển phong cách minh họa 2D/3D hệ thống đồ họa (typography) và dàn trang chi tiết cho ấn phẩm.',
-      image: null,
+      image: '/assets/about/team-my-kim.png?v=4',
     },
   ],
 };

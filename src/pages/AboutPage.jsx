@@ -341,7 +341,7 @@ export default function AboutPage() {
                     <img
                       src={member.image}
                       alt={`${member.name} - ${member.role}`}
-                      className="aspect-square w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="aspect-square w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                     />
                   ) : (
                     <div className="flex aspect-square w-full flex-col items-center justify-center bg-gradient-to-br from-[#F5EBD4] to-[#EAE0C6] p-4 text-center">

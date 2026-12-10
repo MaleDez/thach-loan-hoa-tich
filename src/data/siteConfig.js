@@ -1,8 +1,8 @@
 export const ASSETS = {
   logoWhite: '/assets/logo/logo-white.png',
   logoPrimary: '/assets/logo/logo-primary.png',
-  heroPopupBook: '/assets/book/hero-popup-book.jpg',
-  limitedBoxset: '/assets/products/limited-boxset.jpg',
+  heroPopupBook: '/assets/book/hero-banner.png',
+  limitedBoxset: '/assets/products/limited-boxset.png',
   standardHardcover: '/assets/products/standard-hardcover.jpg',
   footerPattern: '/assets/patterns/footer-pattern.png',
   footerPatternTile: '/assets/patterns/footer-pattern-tile.png',
