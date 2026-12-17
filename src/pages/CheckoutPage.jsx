@@ -188,7 +188,7 @@ export default function CheckoutPage() {
 
   if (completedOrder) {
     return (
-      <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#0F1D3A]">
+      <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#4A2D19]">
         <BreadcrumbBar
           items={[
             { label: 'Cửa hàng', path: '/shop' },
@@ -213,7 +213,7 @@ export default function CheckoutPage() {
             <h1 className="mt-1 font-display text-3xl font-bold text-[#CA431C]">
               Cảm ơn bạn đã đồng hành cùng di sản!
             </h1>
-            <p className="mx-auto mt-2 max-w-lg text-xs leading-relaxed text-[#263754]">
+            <p className="mx-auto mt-2 max-w-lg text-xs leading-relaxed text-[#5E3C26]">
               Đơn đặt trước ấn phẩm <strong>Thạch Loan Hoa Tích</strong> của{' '}
               <strong>{completedOrder.recipient.fullName}</strong> đã được ghi nhận trong phiên trình diễn đồ án (không phát sinh giao dịch thật).
             </p>
@@ -223,14 +223,14 @@ export default function CheckoutPage() {
                 <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#007889]">
                   MÃ ĐƠN HÀNG MÔ PHỎNG
                 </p>
-                <p className="mt-1 font-display text-xl font-bold text-[#0F1D3A]">
+                <p className="mt-1 font-display text-xl font-bold text-[#4A2D19]">
                   {completedOrder.orderCode}
                 </p>
               </div>
             </div>
 
-            <div className="mt-6 rounded-2xl border border-[#EAE0C8] bg-[#FAF5E6]/60 p-5 text-left text-xs text-[#0F1D3A]">
-              <p className="font-bold text-[#0F1D3A]">Thông tin giao nhận:</p>
+            <div className="mt-6 rounded-2xl border border-[#EAE0C8] bg-[#FAF5E6]/60 p-5 text-left text-xs text-[#4A2D19]">
+              <p className="font-bold text-[#4A2D19]">Thông tin giao nhận:</p>
               <p className="mt-1">
                 {completedOrder.recipient.fullName} • {completedOrder.recipient.phone} •{' '}
                 {completedOrder.recipient.email}
@@ -268,7 +268,7 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#0F1D3A]">
+    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#4A2D19]">
       <BreadcrumbBar
         items={[
           { label: 'Cửa hàng', path: '/shop' },
@@ -285,11 +285,11 @@ export default function CheckoutPage() {
               <Sparkles className="h-3 w-3 text-[#CA431C]" />
               <span>THỦ TỤC SƯU TẦM ẤN PHẨM SỐ HÓA</span>
             </div>
-            <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-[#0F1D3A] sm:text-4xl">
+            <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-[#CA431C] sm:text-4xl">
               Hoàn tất đặt trước ấn phẩm di sản
               <span className="block text-[#CA431C]">Thạch Loan Hoa Tích</span>
             </h1>
-            <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-[13px]">
+            <p className="mt-2 text-xs leading-relaxed text-[#5E3C26] sm:text-[13px]">
               Mỗi ấn bản pop-up được chế tác thủ công bằng giấy mỹ thuật bồi gắn lụa, liên kết cùng hệ sinh thái 3D AR tái hiện nguyên mẫu tiếu tượng gốm nóc Hội quán Chợ Lớn thế kỷ XIX.
             </p>
           </div>
@@ -302,7 +302,7 @@ export default function CheckoutPage() {
               <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#007889]">
                 {RELEASE_STATUS.batch}
               </p>
-              <p className="font-display text-sm font-bold text-[#0F1D3A]">
+              <p className="font-display text-sm font-bold text-[#4A2D19]">
                 Chỉ còn {RELEASE_STATUS.remaining} / {RELEASE_STATUS.total} bản
               </p>
             </div>
@@ -313,10 +313,10 @@ export default function CheckoutPage() {
         {items.length === 0 && (
           <div className="mt-7 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E5C996] bg-[#FDF5DC] p-5">
             <div>
-              <p className="font-display text-base font-bold text-[#0F1D3A]">
+              <p className="font-display text-base font-bold text-[#4A2D19]">
                 Giỏ hàng hiện chưa có ấn phẩm nào
               </p>
-              <p className="text-xs text-[#263754]">
+              <p className="text-xs text-[#5E3C26]">
                 Thêm nhanh một ấn bản hoặc quay lại cửa hàng để lựa chọn trước khi xác nhận đơn.
               </p>
             </div>
@@ -354,7 +354,7 @@ export default function CheckoutPage() {
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#CA431C] text-xs font-bold text-white">
                     1
                   </span>
-                  <h2 className="font-display text-lg font-bold text-[#0F1D3A]">
+                  <h2 className="font-display text-lg font-bold text-[#CA431C]">
                     Thông tin nhận sách &amp; liên hệ
                   </h2>
                 </div>
@@ -368,7 +368,7 @@ export default function CheckoutPage() {
                 <div>
                   <label
                     htmlFor="co-fullname"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     HỌ VÀ TÊN NGƯỜI NHẬN *
                   </label>
@@ -378,7 +378,7 @@ export default function CheckoutPage() {
                     value={form.fullName}
                     onChange={(e) => handleFieldChange('fullName', e.target.value)}
                     placeholder="Nguyễn Văn An"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:bg-white focus:outline-none ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:bg-white focus:outline-none ${
                       errors.fullName
                         ? 'border-[#CA431C]'
                         : 'border-[#DDD0B4] focus:border-[#007889]'
@@ -392,7 +392,7 @@ export default function CheckoutPage() {
                 <div>
                   <label
                     htmlFor="co-phone"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     SỐ ĐIỆN THOẠI LIÊN LẠC *
                   </label>
@@ -402,7 +402,7 @@ export default function CheckoutPage() {
                     value={form.phone}
                     onChange={(e) => handleFieldChange('phone', e.target.value)}
                     placeholder="0908 423 889"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:bg-white focus:outline-none ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:bg-white focus:outline-none ${
                       errors.phone
                         ? 'border-[#CA431C]'
                         : 'border-[#DDD0B4] focus:border-[#007889]'
@@ -416,7 +416,7 @@ export default function CheckoutPage() {
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="co-email"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     ĐỊA CHỈ EMAIL NHẬN XÁC NHẬN ĐƠN HÀNG *
                   </label>
@@ -426,7 +426,7 @@ export default function CheckoutPage() {
                     value={form.email}
                     onChange={(e) => handleFieldChange('email', e.target.value)}
                     placeholder="docgia@heritage.vn"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:bg-white focus:outline-none ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:bg-white focus:outline-none ${
                       errors.email
                         ? 'border-[#CA431C]'
                         : 'border-[#DDD0B4] focus:border-[#007889]'
@@ -435,7 +435,7 @@ export default function CheckoutPage() {
                   {errors.email ? (
                     <p className="mt-1 text-[11px] text-[#CA431C]">{errors.email}</p>
                   ) : (
-                    <p className="mt-1 text-[10px] text-[#3B4E6E]">
+                    <p className="mt-1 text-[10px] text-[#7A563C]">
                       Thông tin xác nhận đơn hàng sẽ được gửi tới hòm thư ngay khi hoàn tất.
                     </p>
                   )}
@@ -444,7 +444,7 @@ export default function CheckoutPage() {
                 <div>
                   <label
                     htmlFor="co-city"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     TỈNH / THÀNH PHỐ *
                   </label>
@@ -452,7 +452,7 @@ export default function CheckoutPage() {
                     id="co-city"
                     value={form.city}
                     onChange={(e) => handleFieldChange('city', e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] focus:border-[#007889] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] focus:border-[#007889] focus:bg-white focus:outline-none"
                   >
                     {Object.keys(CITIES).map((city) => (
                       <option key={city} value={city}>
@@ -465,7 +465,7 @@ export default function CheckoutPage() {
                 <div>
                   <label
                     htmlFor="co-district"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     QUẬN / HUYỆN *
                   </label>
@@ -473,7 +473,7 @@ export default function CheckoutPage() {
                     id="co-district"
                     value={form.district}
                     onChange={(e) => handleFieldChange('district', e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] focus:border-[#007889] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] focus:border-[#007889] focus:bg-white focus:outline-none"
                   >
                     {(CITIES[form.city] || []).map((dist) => (
                       <option key={dist} value={dist}>
@@ -486,7 +486,7 @@ export default function CheckoutPage() {
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="co-address"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     ĐỊA CHỈ CHI TIẾT (SỐ NHÀ, TÊN ĐƯỜNG, PHƯỜNG/XÃ) *
                   </label>
@@ -496,7 +496,7 @@ export default function CheckoutPage() {
                     value={form.address}
                     onChange={(e) => handleFieldChange('address', e.target.value)}
                     placeholder="45 Triệu Quang Phục, Phường 10"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:bg-white focus:outline-none ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:bg-white focus:outline-none ${
                       errors.address
                         ? 'border-[#CA431C]'
                         : 'border-[#DDD0B4] focus:border-[#007889]'
@@ -510,7 +510,7 @@ export default function CheckoutPage() {
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="co-note"
-                    className="block text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A]"
+                    className="block text-[10px] font-bold uppercase tracking-wider text-[#4A2D19]"
                   >
                     GHI CHÚ VẬN CHUYỂN TÁC PHẨM THỦ CÔNG
                   </label>
@@ -520,7 +520,7 @@ export default function CheckoutPage() {
                     value={orderNote}
                     onChange={(e) => setOrderNote(e.target.value)}
                     placeholder="Giao giờ hành chính, gọi trước khi đến. Vui lòng giữ phẳng nguyên hộp."
-                    className="mt-1.5 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/85 px-3.5 py-2.5 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:border-[#007889] focus:bg-white focus:outline-none"
                   />
                 </div>
               </div>
@@ -532,7 +532,7 @@ export default function CheckoutPage() {
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#CA431C] text-xs font-bold text-white">
                   2
                 </span>
-                <h2 className="font-display text-lg font-bold text-[#0F1D3A]">
+                <h2 className="font-display text-lg font-bold text-[#CA431C]">
                   Phương thức vận chuyển
                 </h2>
               </div>
@@ -554,7 +554,7 @@ export default function CheckoutPage() {
                         onChange={() => setShippingMethod('standard')}
                         className="accent-[#007889]"
                       />
-                      <span className="font-display text-sm font-bold text-[#0F1D3A]">
+                      <span className="font-display text-sm font-bold text-[#4A2D19]">
                         Tiêu chuẩn
                       </span>
                     </div>
@@ -562,7 +562,7 @@ export default function CheckoutPage() {
                       MIỄN PHÍ
                     </span>
                   </div>
-                  <p className="mt-2 text-[11px] leading-relaxed text-[#263754]">
+                  <p className="mt-2 text-[11px] leading-relaxed text-[#5E3C26]">
                     Đóng gói chuyên dụng bọc chống sốc 5 lớp, hộp gỗ carton bồi cứng chống ẩm. Dự kiến nhận trong 2 – 3 ngày làm việc.
                   </p>
                   <p className="mt-2 inline-flex items-center gap-1 text-[10px] font-semibold text-[#007889]">
@@ -587,7 +587,7 @@ export default function CheckoutPage() {
                         onChange={() => setShippingMethod('express')}
                         className="accent-[#CA431C]"
                       />
-                      <span className="font-display text-sm font-bold text-[#0F1D3A]">
+                      <span className="font-display text-sm font-bold text-[#4A2D19]">
                         Hỏa tốc
                       </span>
                     </div>
@@ -595,7 +595,7 @@ export default function CheckoutPage() {
                       + 50.000 VNĐ
                     </span>
                   </div>
-                  <p className="mt-2 text-[11px] leading-relaxed text-[#263754]">
+                  <p className="mt-2 text-[11px] leading-relaxed text-[#5E3C26]">
                     Giao tận tay 24H nội thành HCM &amp; HN. Kèm cặp găng tay vải trắng mở sách và thư tay cảm tạ từ chủ nhiệm dự án.
                   </p>
                   <p className="mt-2 inline-flex items-center gap-1 text-[10px] font-semibold text-[#CA431C]">
@@ -612,7 +612,7 @@ export default function CheckoutPage() {
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#CA431C] text-xs font-bold text-white">
                   3
                 </span>
-                <h2 className="font-display text-lg font-bold text-[#0F1D3A]">
+                <h2 className="font-display text-lg font-bold text-[#CA431C]">
                   Phương thức thanh toán
                 </h2>
               </div>
@@ -636,7 +636,7 @@ export default function CheckoutPage() {
                         className="accent-[#CA431C]"
                       />
                       <QrCode className="h-4 w-4 text-[#CA431C]" />
-                      <span className="font-display text-sm font-bold text-[#0F1D3A]">
+                      <span className="font-display text-sm font-bold text-[#4A2D19]">
                         Chuyển khoản VietQR tự động (Khuyên dùng)
                       </span>
                     </div>
@@ -647,26 +647,26 @@ export default function CheckoutPage() {
 
                   {paymentMethod === 'vietqr' && (
                     <div className="mt-3 pl-6">
-                      <p className="text-[11px] text-[#263754]">
+                      <p className="text-[11px] text-[#5E3C26]">
                         Hệ thống khởi tạo mã QR mô phỏng với nội dung chuyển khoản và số tiền chính xác. Không lo chuyển nhầm số tài khoản.
                       </p>
                       <div className="mt-3 flex flex-wrap items-center gap-4 rounded-xl border border-[#E5D7BA] bg-white p-3.5">
                         <DecorativeVietQR />
                         <div className="space-y-0.5 text-[11px]">
-                          <p className="font-bold text-[#0F1D3A]">
+                          <p className="font-bold text-[#4A2D19]">
                             Ngân hàng TMCP Quân Đội (MB Bank)
                           </p>
-                          <p className="text-[#263754]">
+                          <p className="text-[#5E3C26]">
                             Số tài khoản:{' '}
                             <strong className="text-[#CA431C]">0288 9988 6688</strong>
                           </p>
-                          <p className="text-[#263754]">
+                          <p className="text-[#5E3C26]">
                             Chủ tài khoản:{' '}
-                            <strong className="text-[#0F1D3A]">
+                            <strong className="text-[#4A2D19]">
                               QUY DI SAN GOM THACH LOAN
                             </strong>
                           </p>
-                          <p className="text-[#263754]">
+                          <p className="text-[#5E3C26]">
                             Nội dung mẫu:{' '}
                             <strong className="text-[#007889]">
                               TLHT {form.phone.replace(/\s+/g, '') || '0908423889'}
@@ -695,15 +695,15 @@ export default function CheckoutPage() {
                       className="accent-[#007889]"
                     />
                     <div>
-                      <p className="font-display text-sm font-bold text-[#0F1D3A]">
+                      <p className="font-display text-sm font-bold text-[#4A2D19]">
                         Thẻ tín dụng / Ghi nợ quốc tế
                       </p>
-                      <p className="text-[11px] text-[#3B4E6E]">
+                      <p className="text-[11px] text-[#7A563C]">
                         Visa, MasterCard, JCB, American Express bảo mật qua Cổng OnePay
                       </p>
                     </div>
                   </div>
-                  <CreditCard className="h-5 w-5 text-[#3B4E6E]" />
+                  <CreditCard className="h-5 w-5 text-[#7A563C]" />
                 </label>
 
                 {/* E-Wallet */}
@@ -723,15 +723,15 @@ export default function CheckoutPage() {
                       className="accent-[#007889]"
                     />
                     <div>
-                      <p className="font-display text-sm font-bold text-[#0F1D3A]">
+                      <p className="font-display text-sm font-bold text-[#4A2D19]">
                         Ví điện tử MoMo / VNPay-QR
                       </p>
-                      <p className="text-[11px] text-[#3B4E6E]">
+                      <p className="text-[11px] text-[#7A563C]">
                         Quét mã tiện lợi qua ứng dụng ngân hàng hoặc MoMo
                       </p>
                     </div>
                   </div>
-                  <Wallet className="h-5 w-5 text-[#3B4E6E]" />
+                  <Wallet className="h-5 w-5 text-[#7A563C]" />
                 </label>
 
                 {/* 50% Deposit */}
@@ -751,10 +751,10 @@ export default function CheckoutPage() {
                       className="accent-[#007889]"
                     />
                     <div>
-                      <p className="font-display text-sm font-bold text-[#0F1D3A]">
+                      <p className="font-display text-sm font-bold text-[#4A2D19]">
                         Đặt cọc 50% ({formatVND(Math.round(finalTotal / 2))}) &amp; Phần còn lại khi nhận
                       </p>
-                      <p className="text-[11px] text-[#3B4E6E]">
+                      <p className="text-[11px] text-[#7A563C]">
                         Kiểm tra sách hài lòng rồi tất toán
                       </p>
                     </div>
@@ -788,7 +788,7 @@ export default function CheckoutPage() {
                   <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#CA431C]">
                     ĐƠN HÀNG CỦA BẠN
                   </p>
-                  <h2 className="mt-0.5 font-display text-xl font-bold text-[#0F1D3A]">
+                  <h2 className="mt-0.5 font-display text-xl font-bold text-[#CA431C]">
                     {hasLimitedBoxset
                       ? `Ấn bản giới hạn (${RELEASE_STATUS.total} bản)`
                       : `Tổng cộng ${totalCount} ấn phẩm`}
@@ -818,10 +818,10 @@ export default function CheckoutPage() {
                       <p className="text-[9px] font-bold uppercase tracking-wider text-[#CA431C]">
                         {item.edition}
                       </p>
-                      <p className="truncate font-display text-sm font-bold text-[#0F1D3A]">
+                      <p className="truncate font-display text-sm font-bold text-[#4A2D19]">
                         {item.name}
                       </p>
-                      <p className="text-[11px] text-[#3B4E6E]">
+                      <p className="text-[11px] text-[#7A563C]">
                         Số lượng: {item.quantity}
                       </p>
                     </div>
@@ -830,7 +830,7 @@ export default function CheckoutPage() {
                         {formatVND(item.price * item.quantity)}
                       </p>
                       {item.originalPrice > item.price && (
-                        <p className="text-[10px] text-[#5A6D8C] line-through">
+                        <p className="text-[10px] text-[#8C6D53] line-through">
                           {formatVND(item.originalPrice * item.quantity)}
                         </p>
                       )}
@@ -846,7 +846,7 @@ export default function CheckoutPage() {
                     <Gift className="h-3.5 w-3.5" />
                     BỘ QUÀ TẶNG ĐÍNH KÈM TỰ ĐỘNG:
                   </p>
-                  <ul className="mt-2 space-y-1.5 text-xs text-[#0F1D3A]">
+                  <ul className="mt-2 space-y-1.5 text-xs text-[#4A2D19]">
                     {['Bộ 05 Bookmark', 'Bộ 05 Art print', 'Bộ 05 Postcard'].map(
                       (gift) => (
                         <li
@@ -871,7 +871,7 @@ export default function CheckoutPage() {
               <div className="mt-4 border-t border-[#EFE5CC] pt-4">
                 <label
                   htmlFor="co-promo"
-                  className="block text-[10px] font-bold uppercase tracking-wider text-[#263754]"
+                  className="block text-[10px] font-bold uppercase tracking-wider text-[#5E3C26]"
                 >
                   MÃ TRI ÂN NGƯỜI YÊU DI SẢN
                 </label>
@@ -882,7 +882,7 @@ export default function CheckoutPage() {
                     value={promoInput}
                     onChange={(e) => setPromoInput(e.target.value)}
                     placeholder="Nhập mã tri ân (nếu có)"
-                    className="w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/75 px-3 py-2 text-xs font-semibold uppercase text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/75 px-3 py-2 text-xs font-semibold uppercase text-[#4A2D19] placeholder:text-[#8C6D53] focus:border-[#007889] focus:bg-white focus:outline-none"
                   />
                   <button
                     type="button"
@@ -902,13 +902,13 @@ export default function CheckoutPage() {
                     <button
                       type="button"
                       onClick={removePromoCode}
-                      className="cursor-pointer text-[#5A6D8C] underline hover:text-[#CA431C]"
+                      className="cursor-pointer text-[#8C6D53] underline hover:text-[#CA431C]"
                     >
                       Gỡ mã
                     </button>
                   </div>
                 ) : (
-                  <p className="mt-1.5 text-[11px] text-[#5A6D8C]">
+                  <p className="mt-1.5 text-[11px] text-[#8C6D53]">
                     Gợi ý mã tri ân: <span className="font-semibold text-[#007889]">CHOLON2026</span>
                   </p>
                 )}
@@ -916,17 +916,17 @@ export default function CheckoutPage() {
 
               {/* Totals */}
               <div className="mt-4 space-y-2 border-t border-[#EFE5CC] pt-4 text-xs">
-                <div className="flex justify-between text-[#263754]">
+                <div className="flex justify-between text-[#5E3C26]">
                   <span>Tạm tính ({totalCount} ấn phẩm)</span>
-                  <span className="font-semibold text-[#0F1D3A]">
+                  <span className="font-semibold text-[#4A2D19]">
                     {formatVND(totalPrice)}
                   </span>
                 </div>
-                <div className="flex justify-between text-[#263754]">
+                <div className="flex justify-between text-[#5E3C26]">
                   <span>Vận chuyển bảo hiểm di sản toàn quốc</span>
                   <span
                     className={`font-semibold ${
-                      shippingFee === 0 ? 'text-[#1F8A6B]' : 'text-[#0F1D3A]'
+                      shippingFee === 0 ? 'text-[#1F8A6B]' : 'text-[#4A2D19]'
                     }`}
                   >
                     {shippingFee === 0 ? 'MIỄN PHÍ' : formatVND(shippingFee)}
@@ -945,10 +945,10 @@ export default function CheckoutPage() {
               <div className="mt-4 border-t border-[#EFE5CC] pt-4">
                 <div className="flex items-baseline justify-between">
                   <div>
-                    <p className="text-sm font-bold text-[#0F1D3A]">
+                    <p className="text-sm font-bold text-[#4A2D19]">
                       Tổng Thanh Toán:
                     </p>
-                    <p className="text-[10px] text-[#3B4E6E]">
+                    <p className="text-[10px] text-[#7A563C]">
                       Đã bao gồm thuế VAT &amp; bảo hiểm nguyên vẹn mẫu gốm
                     </p>
                   </div>
@@ -978,7 +978,7 @@ export default function CheckoutPage() {
               </motion.button>
 
               {/* Trust Badges */}
-              <div className="mt-4 grid grid-cols-3 gap-2 border-t border-[#EFE5CC] pt-4 text-center text-[10px] text-[#3B4E6E]">
+              <div className="mt-4 grid grid-cols-3 gap-2 border-t border-[#EFE5CC] pt-4 text-center text-[10px] text-[#7A563C]">
                 <span className="inline-flex items-center justify-center gap-1">
                   <Lock className="h-3 w-3 text-[#007889]" />
                   Mã hóa 256-bit
@@ -993,7 +993,7 @@ export default function CheckoutPage() {
                 </span>
               </div>
 
-              <div className="mt-3 flex items-center justify-center gap-2 rounded-xl bg-[#FAF5E6] py-2 text-[11px] text-[#263754]">
+              <div className="mt-3 flex items-center justify-center gap-2 rounded-xl bg-[#FAF5E6] py-2 text-[11px] text-[#5E3C26]">
                 <Phone className="h-3.5 w-3.5 text-[#CA431C]" />
                 <span>Hotline Giám tuyển trực 24/7:</span>
                 <span className="rounded bg-[#CA431C]/10 px-2 py-0.5 font-bold text-[#CA431C]">
@@ -1011,7 +1011,7 @@ export default function CheckoutPage() {
                 <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#007889]">
                   ẤN BẢN SƯU TẬP LƯU TRỮ
                 </p>
-                <p className="mt-1 text-[11px] leading-relaxed text-[#0F1D3A]">
+                <p className="mt-1 text-[11px] leading-relaxed text-[#4A2D19]">
                   Được lưu chiếu và bảo trợ chuyên môn bởi Hội đồng Di sản Văn hóa Nam Bộ &amp; Lò gốm Cây Mai.
                 </p>
               </div>
@@ -1036,11 +1036,11 @@ export default function CheckoutPage() {
                 key={item.q}
                 className="card-ceramic-shadow rounded-2xl border border-[#E5D7BA] bg-white p-6"
               >
-                <h3 className="flex items-center gap-2 font-display text-sm font-bold text-[#0F1D3A]">
+                <h3 className="flex items-center gap-2 font-display text-sm font-bold text-[#007889]">
                   <HelpCircle className="h-4 w-4 shrink-0 text-[#CA431C]" />
                   <span>{item.q}</span>
                 </h3>
-                <p className="mt-2.5 text-xs leading-relaxed text-[#263754]">
+                <p className="mt-2.5 text-xs leading-relaxed text-[#5E3C26]">
                   {item.a}
                 </p>
               </div>

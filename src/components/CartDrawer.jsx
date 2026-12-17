@@ -65,10 +65,10 @@ export default function CartDrawer() {
                   <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[#F4EBCE] text-[#007889]">
                     <ShoppingBag className="h-7 w-7" />
                   </div>
-                  <p className="mt-4 font-display text-lg font-semibold text-[#0F1D3A]">
+                  <p className="mt-4 font-display text-lg font-semibold text-[#4A2D19]">
                     Giỏ hàng đang trống
                   </p>
-                  <p className="mt-1 max-w-xs text-xs text-[#3B4E6E]">
+                  <p className="mt-1 max-w-xs text-xs text-[#7A563C]">
                     Khám phá hai ấn bản đặc biệt của Thạch Loan Hoa Tích để thêm vào bộ sưu tập.
                   </p>
                   <button
@@ -96,13 +96,13 @@ export default function CartDrawer() {
                             <p className="text-[10px] font-semibold uppercase tracking-wider text-[#007889]">
                               {item.edition}
                             </p>
-                            <h3 className="font-display text-sm font-bold text-[#0F1D3A]">
+                            <h3 className="font-display text-sm font-bold text-[#007889]">
                               {item.name}
                             </h3>
                           </div>
                           <button
                             onClick={() => removeFromCart(item.id)}
-                            className="cursor-pointer text-[#5A6D8C] transition-colors hover:text-[#CA431C]"
+                            className="cursor-pointer text-[#8C6D53] transition-colors hover:text-[#CA431C]"
                             aria-label={`Xóa ${item.name}`}
                           >
                             <Trash2 className="h-4 w-4" />
@@ -113,7 +113,7 @@ export default function CartDrawer() {
                           <div className="flex items-center rounded-full border border-[#D8CCB0] bg-[#FAF5E6]">
                             <button
                               onClick={() => updateQuantity(item.id, -1)}
-                              className="cursor-pointer px-2 py-1 text-[#0F1D3A] hover:text-[#CA431C]"
+                              className="cursor-pointer px-2 py-1 text-[#4A2D19] hover:text-[#CA431C]"
                               aria-label="Giảm số lượng"
                             >
                               <Minus className="h-3 w-3" />
@@ -123,7 +123,7 @@ export default function CartDrawer() {
                             </span>
                             <button
                               onClick={() => updateQuantity(item.id, 1)}
-                              className="cursor-pointer px-2 py-1 text-[#0F1D3A] hover:text-[#CA431C]"
+                              className="cursor-pointer px-2 py-1 text-[#4A2D19] hover:text-[#CA431C]"
                               aria-label="Tăng số lượng"
                             >
                               <Plus className="h-3 w-3" />
@@ -144,7 +144,7 @@ export default function CartDrawer() {
             {items.length > 0 && (
               <div className="border-t border-[#E5D8BC] bg-white px-6 py-5">
                 <div className="flex items-center justify-between text-sm">
-                  <span className="text-[#263754]">Tạm tính</span>
+                  <span className="text-[#5E3C26]">Tạm tính</span>
                   <span className="font-display text-lg font-bold text-[#CA431C]">
                     {formatVND(totalPrice)}
                   </span>

@@ -33,7 +33,7 @@ export default function ProductSection() {
           <h2 className="mt-2 font-display text-3xl font-bold text-[#CA431C] sm:text-4xl">
             Lựa Chọn Phiên Bản Trải Nghiệm
           </h2>
-          <p className="mt-3 text-xs leading-relaxed text-[#263754] sm:text-sm">
+          <p className="mt-3 text-xs leading-relaxed text-[#5E3C26] sm:text-sm">
             Mỗi ấn bản đều mang trọn tinh hoa di sản Nam Bộ và được gia công tỉ mỉ bằng công nghệ đóng sách thủ công cao cấp.
           </p>
         </motion.div>
@@ -70,7 +70,7 @@ export default function ProductSection() {
                     className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   {product.imageBadge && (
-                    <span className="absolute bottom-3 left-3 rounded-md bg-white/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#0F1D3A] shadow-xs backdrop-blur-xs">
+                    <span className="absolute bottom-3 left-3 rounded-md bg-white/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#4A2D19] shadow-xs backdrop-blur-xs">
                       {product.imageBadge}
                     </span>
                   )}
@@ -82,7 +82,7 @@ export default function ProductSection() {
                     {product.edition}
                   </p>
                   <Link to={`/product/${product.id}`}>
-                    <h3 className="mt-1 font-display text-2xl font-bold text-[#0F1D3A] transition-colors group-hover:text-[#CA431C]">
+                    <h3 className="mt-1 font-display text-2xl font-bold text-[#007889] transition-colors group-hover:text-[#CA431C]">
                       {product.name}
                     </h3>
                   </Link>
@@ -93,7 +93,7 @@ export default function ProductSection() {
                       {product.priceFormatted}
                     </span>
                     {product.originalPriceFormatted && (
-                      <span className="text-xs text-[#5A6D8C] line-through">
+                      <span className="text-xs text-[#8C6D53] line-through">
                         {product.originalPriceFormatted}
                       </span>
                     )}
@@ -104,7 +104,7 @@ export default function ProductSection() {
                     {product.features.map((feature) => (
                       <li
                         key={feature}
-                        className="flex items-start gap-2.5 text-xs leading-relaxed text-[#0F1D3A]"
+                        className="flex items-start gap-2.5 text-xs leading-relaxed text-[#4A2D19]"
                       >
                         <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#007889]/12 text-[#007889]">
                           <Check className="h-3 w-3 stroke-[2.5]" />

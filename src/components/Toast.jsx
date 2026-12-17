@@ -19,7 +19,7 @@ export default function Toast() {
         >
           <button
             onClick={dismissToast}
-            className="absolute top-3.5 right-3.5 cursor-pointer rounded-full p-1 text-[#5A6D8C] transition-colors hover:bg-[#FAF5E6] hover:text-[#CA431C]"
+            className="absolute top-3.5 right-3.5 cursor-pointer rounded-full p-1 text-[#8C6D53] transition-colors hover:bg-[#FAF5E6] hover:text-[#CA431C]"
             aria-label="Đóng thông báo"
           >
             <X className="h-5 w-5" />
@@ -35,7 +35,7 @@ export default function Toast() {
             </div>
           )}
 
-          <p className="text-base font-semibold leading-snug text-[#0F1D3A]">
+          <p className="text-base font-semibold leading-snug text-[#4A2D19]">
             {toast.message}
           </p>
         </motion.div>

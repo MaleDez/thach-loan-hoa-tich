@@ -53,11 +53,11 @@ export default function AboutPage() {
   };
 
   return (
-    <div className="paper-texture bg-[#FAF5E6] text-[#0F1D3A]">
+    <div className="paper-texture bg-[#FAF5E6] text-[#4A2D19]">
       <BreadcrumbBar
         items={[{ label: 'Về Dự Án' }]}
         rightContent={
-          <span className="inline-flex items-center gap-2 font-medium text-[#263754]">
+          <span className="inline-flex items-center gap-2 font-medium text-[#5E3C26]">
             <span className="h-2 w-2 rounded-full bg-[#CA431C]" />
             Hồ sơ dự án • Di sản Văn hóa Nam Bộ
           </span>
@@ -78,16 +78,16 @@ export default function AboutPage() {
             transition={{ duration: 0.55 }}
             className="max-w-3xl"
           >
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#CA431C]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#007889]">
               {ABOUT_HERO.eyebrow}
             </p>
 
-            <h1 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#0F1D3A] sm:text-5xl lg:text-[52px]">
+            <h1 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#CA431C] sm:text-5xl lg:text-[52px]">
               {ABOUT_HERO.titlePrefix}{' '}
               <span className="italic text-[#CA431C]">{ABOUT_HERO.titleHighlight}</span>
             </h1>
 
-            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#263754] sm:text-[15px]">
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#5E3C26] sm:text-[15px]">
               {ABOUT_HERO.description}
             </p>
 
@@ -106,7 +106,7 @@ export default function AboutPage() {
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => scrollToSection('team')}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#CA431C] bg-white/80 px-6 py-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#CA431C] transition-colors hover:bg-[#CA431C] hover:text-white"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#007889] bg-white/80 px-6 py-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#007889] transition-colors hover:bg-[#007889] hover:text-white"
               >
                 <Users className="h-3.5 w-3.5" />
                 <span>ĐỘI NGŨ KIẾN TẠO</span>
@@ -132,7 +132,7 @@ export default function AboutPage() {
                 <p className="mt-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#007889]">
                   {stat.label}
                 </p>
-                <p className="mt-2 text-xs leading-relaxed text-[#263754]">
+                <p className="mt-2 text-xs leading-relaxed text-[#5E3C26]">
                   {stat.desc}
                 </p>
               </div>
@@ -151,15 +151,15 @@ export default function AboutPage() {
             transition={{ duration: 0.55 }}
             className="max-w-3xl"
           >
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#CA431C]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#007889]">
               {ABOUT_STORY.eyebrow}
             </p>
-            <h2 className="mt-2 font-display text-2xl font-bold leading-snug text-[#0F1D3A] sm:text-3xl lg:text-4xl">
+            <h2 className="mt-2 font-display text-2xl font-bold leading-snug text-[#CA431C] sm:text-3xl lg:text-4xl">
               {ABOUT_STORY.heading}
             </h2>
           </motion.div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-stretch">
+          <div className="mt-10 grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
             {/* Left Story Card */}
             <motion.div
               initial={{ opacity: 0, y: 22 }}
@@ -169,13 +169,15 @@ export default function AboutPage() {
               className="card-ceramic-shadow flex flex-col justify-between rounded-2xl border border-[#E5D7BA] bg-white p-6 sm:p-8 lg:col-span-5"
             >
               <div>
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#CA431C]/12 text-[#CA431C]">
-                  <Landmark className="h-5 w-5" />
+                <div className="flex items-center gap-3.5">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#CA431C]/12 text-[#CA431C]">
+                    <Landmark className="h-5 w-5" />
+                  </div>
+                  <h3 className="font-display text-xl font-bold leading-snug text-balance text-[#007889]">
+                    {ABOUT_STORY.cardTitle}
+                  </h3>
                 </div>
-                <h3 className="mt-4 font-display text-xl font-bold text-balance text-[#CA431C]">
-                  {ABOUT_STORY.cardTitle}
-                </h3>
-                <div className="mt-4 space-y-3.5 text-xs leading-relaxed text-[#0F1D3A] sm:text-[13px]">
+                <div className="mt-4 space-y-3.5 text-xs leading-relaxed text-[#4A2D19] sm:text-[13px]">
                   {ABOUT_STORY.paragraphs.map((p, idx) => (
                     <p key={idx}>{p}</p>
                   ))}
@@ -194,7 +196,7 @@ export default function AboutPage() {
             </motion.div>
 
             {/* Right Photos + Vision Card */}
-            <div className="flex flex-col justify-between gap-5 lg:col-span-7">
+            <div className="flex flex-col gap-5 lg:col-span-7">
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {ABOUT_STORY.photos.map((photo, idx) => (
                   <motion.figure
@@ -208,7 +210,7 @@ export default function AboutPage() {
                     <img
                       src={photo.src}
                       alt={photo.caption}
-                      className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="aspect-[6/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1C140F]/90 via-[#1C140F]/55 to-transparent px-4 pt-8 pb-3 text-[11px] font-medium text-[#FAF5E6]">
                       {photo.caption}
@@ -222,12 +224,12 @@ export default function AboutPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.55, delay: 0.15 }}
-                className="rounded-2xl border border-[#DFC99B] bg-[#F4E7C8] p-6 shadow-xs"
+                className="rounded-2xl border border-[#DFC99B] bg-[#F4E7C8] p-5 shadow-xs sm:p-6"
               >
                 <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#CA431C]">
                   {ABOUT_STORY.visionTitle}
                 </p>
-                <p className="mt-2.5 text-xs leading-relaxed text-[#0F1D3A] sm:text-[13px]">
+                <p className="mt-2.5 text-xs leading-relaxed text-[#4A2D19] sm:text-[13px]">
                   {ABOUT_STORY.visionText}
                 </p>
               </motion.div>
@@ -246,13 +248,13 @@ export default function AboutPage() {
             transition={{ duration: 0.55 }}
             className="mx-auto max-w-2xl text-center"
           >
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#CA431C]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#007889]">
               {ABOUT_PILLARS.eyebrow}
             </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#0F1D3A] sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-bold text-[#CA431C] sm:text-4xl">
               {ABOUT_PILLARS.heading}
             </h2>
-            <p className="mt-3 text-xs leading-relaxed text-[#263754] sm:text-sm">
+            <p className="mt-3 text-xs leading-relaxed text-[#5E3C26] sm:text-sm">
               {ABOUT_PILLARS.subtitle}
             </p>
           </motion.div>
@@ -281,10 +283,10 @@ export default function AboutPage() {
                     >
                       {item.step}
                     </p>
-                    <h3 className="mt-1 font-display text-xl font-bold text-[#0F1D3A]">
+                    <h3 className="mt-1 font-display text-xl font-bold text-[#4A2D19]">
                       {item.title}
                     </h3>
-                    <p className="mt-3 text-xs leading-relaxed text-[#263754]">
+                    <p className="mt-3 text-xs leading-relaxed text-[#5E3C26]">
                       {item.description}
                     </p>
                   </div>
@@ -293,7 +295,7 @@ export default function AboutPage() {
                     <p className={`text-[10px] font-bold uppercase tracking-[0.12em] ${style.stepColor}`}>
                       {item.metaLabel}
                     </p>
-                    <p className="mt-1 text-[10px] leading-relaxed text-[#3B4E6E]">
+                    <p className="mt-1 text-[10px] leading-relaxed text-[#7A563C]">
                       {item.metaValue}
                     </p>
                   </div>
@@ -314,10 +316,10 @@ export default function AboutPage() {
             transition={{ duration: 0.55 }}
             className="mx-auto max-w-2xl text-center"
           >
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#CA431C]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#007889]">
               {ABOUT_TEAM.eyebrow}
             </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#0F1D3A] sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-bold text-[#CA431C] sm:text-4xl">
               {ABOUT_TEAM.heading}
             </h2>
           </motion.div>
@@ -334,7 +336,7 @@ export default function AboutPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.5, delay: idx * 0.08 }}
-                className="group card-ceramic-shadow overflow-hidden rounded-2xl border border-[#E5D7BA] bg-[#FAF5E6] p-3.5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                className="group card-ceramic-shadow flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5D7BA] bg-[#FAF5E6] p-3.5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
               >
                 <div className="overflow-hidden rounded-xl bg-[#EFE5CC]">
                   {member.image ? (
@@ -349,21 +351,21 @@ export default function AboutPage() {
                         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#007889]/10 text-[#007889]/70">
                           <UserRound className="h-7 w-7" />
                         </div>
-                        <p className="mt-2.5 text-[11px] font-semibold text-[#3B4E6E]">
+                        <p className="mt-2.5 text-[11px] font-semibold text-[#7A563C]">
                           Chưa cập nhật ảnh
                         </p>
                       </div>
                     </div>
                   )}
                 </div>
-                <div className="px-1 pt-4 pb-1">
+                <div className="flex flex-1 flex-col px-1 pt-4 pb-1">
                   <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#007889]">
                     {member.role}
                   </p>
                   <h3 className="mt-1 font-display text-lg font-bold text-[#CA431C]">
                     {member.name}
                   </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#263754]">
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#5E3C26]">
                     {member.bio}
                   </p>
                 </div>
@@ -380,7 +382,7 @@ export default function AboutPage() {
             <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#007889]">
               {ABOUT_PARTNERS.eyebrow}
             </p>
-            <h2 className="mt-2 font-display text-2xl font-bold text-[#0F1D3A] sm:text-3xl">
+            <h2 className="mt-2 font-display text-2xl font-bold text-[#CA431C] sm:text-3xl">
               {ABOUT_PARTNERS.heading}
             </h2>
           </div>
@@ -396,7 +398,7 @@ export default function AboutPage() {
                   <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F4EBCE] text-[#CA431C]">
                     <Icon className="h-4 w-4" />
                   </div>
-                  <p className="mt-3 font-display text-xs font-bold text-[#0F1D3A]">
+                  <p className="mt-3 font-display text-xs font-bold text-[#4A2D19]">
                     {partner.name}
                   </p>
                   <p className="mt-1 text-[10px] text-[#007889]">{partner.sub}</p>
@@ -432,16 +434,16 @@ export default function AboutPage() {
             </div>
 
             <div className="relative z-10 max-w-2xl">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-[#D4B47A] bg-[#FAF5E6]/85 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-[#CA431C]">
-                <Sparkles className="h-3 w-3 text-[#CA431C]" />
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-[#007889]/35 bg-[#FAF5E6]/85 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-[#007889]">
+                <Sparkles className="h-3 w-3 text-[#007889]" />
                 <span>{ABOUT_CTA.badge}</span>
               </div>
 
-              <h2 className="mt-4 font-display text-2xl font-bold leading-snug text-[#0F1D3A] sm:text-3xl lg:text-4xl">
+              <h2 className="mt-4 font-display text-2xl font-bold leading-snug text-[#CA431C] sm:text-3xl lg:text-4xl">
                 {ABOUT_CTA.heading}
               </h2>
 
-              <p className="mt-3 text-xs leading-relaxed text-[#263754] sm:text-sm">
+              <p className="mt-3 text-xs leading-relaxed text-[#5E3C26] sm:text-sm">
                 {ABOUT_CTA.description}
               </p>
 

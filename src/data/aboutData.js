@@ -105,13 +105,13 @@ export const ABOUT_TEAM = {
       role: 'CỐ VẤN CHUYÊN MÔN',
       name: 'Đào Lê Dung',
       bio: 'Định hướng nghiên cứu văn hóa, cố vấn chuyên môn di sản và đồng hành xuyên suốt quá trình hoàn thiện ấn phẩm.',
-      image: '/assets/about/team-dao-le-dung.jpg',
+      image: '/assets/about/team-dao-le-dung-v6.jpg',
     },
     {
       role: 'CHỦ NHIỆM DỰ ÁN',
       name: 'Trần Hoài Nam',
       bio: 'Điều phối dự án, nghiên cứu cấu trúc gập nổi 3D, định hướng tạo dáng và hoàn thiện nghệ thuật tiểu bản.',
-      image: '/assets/about/team-hoai-nam.png?v=4',
+      image: '/assets/about/team-hoai-nam.png?v=6',
     },
     {
       role: 'CHUYÊN VIÊN 3D & AR',

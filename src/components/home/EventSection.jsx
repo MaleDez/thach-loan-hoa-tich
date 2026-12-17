@@ -88,12 +88,12 @@ export default function EventSection() {
           </h2>
 
           {/* Date & Location */}
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-medium text-[#263754]">
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-medium text-[#5E3C26]">
             <span className="inline-flex items-center gap-1.5">
               <Calendar className="h-3.5 w-3.5 text-[#007889]" />
               {EVENT_CONFIG.displayDate}
             </span>
-            <span className="hidden text-[#5A6D8C] sm:inline">•</span>
+            <span className="hidden text-[#8C6D53] sm:inline">•</span>
             <span className="inline-flex items-center gap-1.5 uppercase tracking-wide">
               <MapPin className="h-3.5 w-3.5 text-[#007889]" />
               {EVENT_CONFIG.location}
@@ -121,7 +121,7 @@ export default function EventSection() {
               >
                 {block.value}
               </span>
-              <span className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#3B4E6E]">
+              <span className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#7A563C]">
                 {block.label}
               </span>
             </div>
@@ -136,10 +136,10 @@ export default function EventSection() {
           transition={{ duration: 0.55, delay: 0.18 }}
           className="card-ceramic-shadow mx-auto mt-8 max-w-xl rounded-2xl border border-[#DFD2B4] bg-[#FAF5E6] px-6 py-7 sm:px-8"
         >
-          <h3 className="font-display text-lg font-bold text-[#CA431C] sm:text-xl">
+          <h3 className="font-display text-lg font-bold text-[#007889] sm:text-xl">
             {EVENT_CONFIG.formTitle}
           </h3>
-          <p className="mx-auto mt-1.5 max-w-lg whitespace-pre-line text-xs leading-relaxed text-[#263754]">
+          <p className="mx-auto mt-1.5 max-w-lg whitespace-pre-line text-xs leading-relaxed text-[#5E3C26]">
             {EVENT_CONFIG.formSubtitle}
           </p>
 
@@ -157,7 +157,7 @@ export default function EventSection() {
               }}
               placeholder={EVENT_CONFIG.inputPlaceholder}
               aria-label="Email đăng ký tham dự triển lãm"
-              className="flex-1 rounded-full border border-[#D8CCB0] bg-[#F4EBCE]/60 px-5 py-3 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:bg-white focus:outline-none"
+              className="flex-1 rounded-full border border-[#D8CCB0] bg-[#F4EBCE]/60 px-5 py-3 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:border-[#007889] focus:bg-white focus:outline-none"
             />
             <motion.button
               whileHover={{ scale: 1.02 }}
@@ -197,7 +197,7 @@ export default function EventSection() {
             >
               <button
                 onClick={() => setTicketModal(null)}
-                className="absolute top-4 right-4 cursor-pointer rounded-full p-1 text-[#3B4E6E] hover:bg-black/5"
+                className="absolute top-4 right-4 cursor-pointer rounded-full p-1 text-[#7A563C] hover:bg-black/5"
                 aria-label="Đóng hộp thoại"
               >
                 <X className="h-5 w-5" />
@@ -207,19 +207,19 @@ export default function EventSection() {
                 <CheckCircle2 className="h-8 w-8" />
               </div>
 
-              <h4 className="mt-4 font-display text-2xl font-bold text-[#CA431C]">
+              <h4 className="mt-4 font-display text-2xl font-bold text-[#007889]">
                 Đăng Ký Thành Công
               </h4>
-              <p className="mt-2 text-xs leading-relaxed text-[#263754]">
+              <p className="mt-2 text-xs leading-relaxed text-[#5E3C26]">
                 Vé mời điện tử mô phỏng đã được ghi nhận cho{' '}
-                <strong className="text-[#0F1D3A]">{ticketModal.email}</strong>. Hẹn gặp bạn tại sự kiện ra mắt sách Thạch Loan Hoa Tích!
+                <strong className="text-[#4A2D19]">{ticketModal.email}</strong>. Hẹn gặp bạn tại sự kiện ra mắt sách Thạch Loan Hoa Tích!
               </p>
 
               <div className="mt-5 rounded-xl border border-dashed border-[#007889]/40 bg-white px-4 py-3">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.15em] text-[#007889]">
                   MÃ VÉ THAM DỰ DEMO
                 </p>
-                <p className="mt-1 font-display text-xl font-bold tracking-wider text-[#0F1D3A]">
+                <p className="mt-1 font-display text-xl font-bold tracking-wider text-[#4A2D19]">
                   {ticketModal.code}
                 </p>
               </div>

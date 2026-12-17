@@ -53,7 +53,7 @@ export default function StatsSection() {
               <div className="font-display text-3xl font-bold text-[#1B3F8D] sm:text-[34px]">
                 <CountUpNumber target={stat.value} suffix={stat.suffix} />
               </div>
-              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#3B4E6E]">
+              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#7A563C]">
                 {stat.label}
               </p>
             </div>

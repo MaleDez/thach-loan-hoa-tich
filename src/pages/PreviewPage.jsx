@@ -156,7 +156,7 @@ export default function PreviewPage() {
   const limitedProduct = PRODUCTS[0];
 
   return (
-    <div className="paper-texture min-h-[80vh] bg-[#FFF8ED] pb-20 text-[#0F1D3A]">
+    <div className="paper-texture min-h-[80vh] bg-[#FFF8ED] pb-20 text-[#4A2D19]">
       <BreadcrumbBar items={[{ label: 'Đọc thử ấn phẩm' }]} />
 
       {/* II.2. Book Intro Header */}
@@ -170,7 +170,7 @@ export default function PreviewPage() {
               Trải nghiệm đọc thử và tương tác với{' '}
               <span className="whitespace-nowrap">ấn bản</span>
             </h1>
-            <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-sm">
+            <p className="mt-2 text-xs leading-relaxed text-[#5E3C26] sm:text-sm">
               {BOOK_META.introDescription}
             </p>
           </div>
@@ -215,14 +215,14 @@ export default function PreviewPage() {
               onClick={() => flipbookRef.current?.flipPrev()}
               disabled={currentPage <= 0}
               aria-label="Về trang trước"
-              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#DDD0B4] bg-[#FFF8ED] px-3 py-1.5 text-xs font-semibold text-[#0F1D3A] transition-colors hover:border-[#C94420] hover:text-[#C94420] disabled:pointer-events-none disabled:opacity-40"
+              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#DDD0B4] bg-[#FFF8ED] px-3 py-1.5 text-xs font-semibold text-[#4A2D19] transition-colors hover:border-[#C94420] hover:text-[#C94420] disabled:pointer-events-none disabled:opacity-40"
             >
               <ChevronLeft className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">Trang trước</span>
             </button>
 
             <div className="flex items-center gap-2 rounded-full bg-[#FFF2D3]/75 px-3.5 py-1.5 text-xs">
-              <span className="font-bold text-[#0F1D3A]">
+              <span className="font-bold text-[#4A2D19]">
                 {activePageInfo.pageText}
               </span>
               <span className="text-[#C94420]/50">|</span>
@@ -236,7 +236,7 @@ export default function PreviewPage() {
               onClick={() => flipbookRef.current?.flipNext()}
               disabled={currentPage >= maxAllowedIndex}
               aria-label="Trang kế tiếp"
-              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#DDD0B4] bg-[#FFF8ED] px-3 py-1.5 text-xs font-semibold text-[#0F1D3A] transition-colors hover:border-[#C94420] hover:text-[#C94420] disabled:pointer-events-none disabled:opacity-40"
+              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#DDD0B4] bg-[#FFF8ED] px-3 py-1.5 text-xs font-semibold text-[#4A2D19] transition-colors hover:border-[#C94420] hover:text-[#C94420] disabled:pointer-events-none disabled:opacity-40"
             >
               <span className="hidden sm:inline">Trang sau</span>
               <ChevronRight className="h-3.5 w-3.5" />
@@ -251,7 +251,7 @@ export default function PreviewPage() {
                 onClick={handleZoomOut}
                 disabled={zoom <= 0.85}
                 aria-label="Thu nhỏ"
-                className="cursor-pointer rounded-full p-1.5 text-[#0F1D3A] transition-colors hover:text-[#C94420] disabled:opacity-40"
+                className="cursor-pointer rounded-full p-1.5 text-[#4A2D19] transition-colors hover:text-[#C94420] disabled:opacity-40"
               >
                 <ZoomOut className="h-3.5 w-3.5" />
               </button>
@@ -259,7 +259,7 @@ export default function PreviewPage() {
                 type="button"
                 onClick={handleZoomReset}
                 title="Khôi phục kích thước 100%"
-                className="inline-flex cursor-pointer items-center gap-1 px-2 text-[11px] font-bold text-[#0F1D3A] hover:text-[#008A98]"
+                className="inline-flex cursor-pointer items-center gap-1 px-2 text-[11px] font-bold text-[#4A2D19] hover:text-[#008A98]"
               >
                 <span>{Math.round(zoom * 100)}%</span>
                 {zoom !== 1 && <RotateCcw className="h-3 w-3" />}
@@ -269,7 +269,7 @@ export default function PreviewPage() {
                 onClick={handleZoomIn}
                 disabled={zoom >= 1.3}
                 aria-label="Phóng to"
-                className="cursor-pointer rounded-full p-1.5 text-[#0F1D3A] transition-colors hover:text-[#C94420] disabled:opacity-40"
+                className="cursor-pointer rounded-full p-1.5 text-[#4A2D19] transition-colors hover:text-[#C94420] disabled:opacity-40"
               >
                 <ZoomIn className="h-3.5 w-3.5" />
               </button>
@@ -283,7 +283,7 @@ export default function PreviewPage() {
               className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${
                 soundEnabled
                   ? 'border-[#008A98] bg-[#008A98]/10 text-[#008A98]'
-                  : 'border-[#DDD0B4] bg-[#FFF8ED] text-[#3B4E6E] hover:text-[#0F1D3A]'
+                  : 'border-[#DDD0B4] bg-[#FFF8ED] text-[#7A563C] hover:text-[#4A2D19]'
               }`}
             >
               {soundEnabled ? (
@@ -298,7 +298,7 @@ export default function PreviewPage() {
               type="button"
               onClick={toggleFullscreen}
               aria-label={isFullscreen ? 'Thoát toàn màn hình' : 'Xem toàn màn hình'}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#DDD0B4] bg-[#FFF8ED] px-3 py-1.5 text-xs font-semibold text-[#0F1D3A] transition-colors hover:border-[#008A98] hover:text-[#008A98]"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#DDD0B4] bg-[#FFF8ED] px-3 py-1.5 text-xs font-semibold text-[#4A2D19] transition-colors hover:border-[#008A98] hover:text-[#008A98]"
             >
               {isFullscreen ? (
                 <Minimize2 className="h-3.5 w-3.5" />
@@ -329,7 +329,7 @@ export default function PreviewPage() {
                 Mục lục đọc thử theo chương
               </p>
               {!isUnlocked && (
-                <p className="text-[11px] text-[#3B4E6E]">
+                <p className="text-[11px] text-[#7A563C]">
                   Đang mở miễn phí {BOOK_META.freePreviewCount} trang đầu tiên
                 </p>
               )}
@@ -377,12 +377,12 @@ export default function PreviewPage() {
                     <div className="mt-2 px-1 pb-0.5">
                       <p
                         className={`truncate text-xs font-bold ${
-                          isActive ? 'text-[#C94420]' : 'text-[#0F1D3A]'
+                          isActive ? 'text-[#C94420]' : 'text-[#4A2D19]'
                         }`}
                       >
                         {chapter.label}
                       </p>
-                      <p className="mt-0.5 flex items-center justify-between text-[10px] text-[#3B4E6E]">
+                      <p className="mt-0.5 flex items-center justify-between text-[10px] text-[#7A563C]">
                         <span>{chapter.pageText}</span>
                         {!accessible && (
                           <span className="font-semibold text-[#C94420]">Khóa</span>
@@ -417,7 +417,7 @@ export default function PreviewPage() {
                 <h2 className="mt-4 font-display text-sm font-bold uppercase tracking-[0.08em] text-[#C94420]">
                   {card.title}
                 </h2>
-                <p className="mt-2 text-xs leading-relaxed text-[#263754] sm:text-[13px]">
+                <p className="mt-2 text-xs leading-relaxed text-[#5E3C26] sm:text-[13px]">
                   <NoBreakPopUp text={card.description} />
                 </p>
               </motion.article>
@@ -442,7 +442,7 @@ export default function PreviewPage() {
             <h2 className="mt-2 font-display text-2xl font-bold leading-snug text-[#C94420] sm:text-3xl">
               {PREVIEW_CTA.title}
             </h2>
-            <p className="mt-3 max-w-xl text-xs leading-relaxed text-[#263754] sm:text-sm">
+            <p className="mt-3 max-w-xl text-xs leading-relaxed text-[#5E3C26] sm:text-sm">
               {PREVIEW_CTA.description}
             </p>
 
@@ -476,7 +476,7 @@ export default function PreviewPage() {
               {PREVIEW_CTA.benefits.map((benefit) => (
                 <li
                   key={benefit}
-                  className="flex items-start gap-2.5 text-xs leading-relaxed text-[#0F1D3A]"
+                  className="flex items-start gap-2.5 text-xs leading-relaxed text-[#4A2D19]"
                 >
                   <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#008A98]/15 text-[#008A98]">
                     <Check className="h-3 w-3 stroke-[2.5]" />

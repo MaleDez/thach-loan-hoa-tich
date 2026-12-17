@@ -10,7 +10,7 @@ export default function PlaceholderPage({ title, description }) {
       <h1 className="mt-2 font-display text-3xl font-bold text-[#CA431C] sm:text-4xl">
         {title}
       </h1>
-      <p className="mt-3 max-w-md text-sm text-[#263754]">{description}</p>
+      <p className="mt-3 max-w-md text-sm text-[#5E3C26]">{description}</p>
       <Link
         to="/"
         className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#CA431C] px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#AE3715]"

@@ -62,7 +62,7 @@ export default function HeroSection() {
             {HERO_DATA.title}
           </h1>
 
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#263754] sm:text-[15px]">
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#5E3C26] sm:text-[15px]">
             {HERO_DATA.description}
           </p>
 
@@ -125,14 +125,14 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold text-[#0F1D3A]">
+                    <span className="text-xs font-bold text-[#4A2D19]">
                       {HERO_DATA.floatingCards[2].title}
                     </span>
                     <span className="rounded-full bg-[#2FAF8E]/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#007889]">
                       {HERO_DATA.floatingCards[2].badge}
                     </span>
                   </div>
-                  <p className="mt-0.5 text-[10px] leading-snug text-[#263754]">
+                  <p className="mt-0.5 text-[10px] leading-snug text-[#5E3C26]">
                     {HERO_DATA.floatingCards[2].description}
                   </p>
                 </div>
@@ -151,10 +151,10 @@ export default function HeroSection() {
               <Paintbrush className="h-4 w-4" />
             </div>
             <div>
-              <h3 className="text-xs font-bold text-[#0F1D3A]">
+              <h3 className="text-xs font-bold text-[#4A2D19]">
                 {HERO_DATA.floatingCards[0].title}
               </h3>
-              <p className="mt-0.5 text-[11px] leading-snug text-[#263754]">
+              <p className="mt-0.5 text-[11px] leading-snug text-[#5E3C26]">
                 {HERO_DATA.floatingCards[0].description}
               </p>
             </div>
@@ -171,10 +171,10 @@ export default function HeroSection() {
               <Scissors className="h-4 w-4" />
             </div>
             <div>
-              <h3 className="text-xs font-bold text-[#0F1D3A]">
+              <h3 className="text-xs font-bold text-[#4A2D19]">
                 {HERO_DATA.floatingCards[1].title}
               </h3>
-              <p className="mt-0.5 text-[11px] leading-snug text-[#263754]">
+              <p className="mt-0.5 text-[11px] leading-snug text-[#5E3C26]">
                 {HERO_DATA.floatingCards[1].description}
               </p>
             </div>
@@ -185,10 +185,10 @@ export default function HeroSection() {
             <div className="flex items-start gap-2.5 rounded-xl border border-[#E5D7BA] bg-white p-3.5 shadow-xs">
               <Paintbrush className="mt-0.5 h-4 w-4 shrink-0 text-[#CA431C]" />
               <div>
-                <h3 className="text-xs font-bold text-[#0F1D3A]">
+                <h3 className="text-xs font-bold text-[#4A2D19]">
                   {HERO_DATA.floatingCards[0].title}
                 </h3>
-                <p className="mt-0.5 text-[11px] text-[#263754]">
+                <p className="mt-0.5 text-[11px] text-[#5E3C26]">
                   {HERO_DATA.floatingCards[0].description}
                 </p>
               </div>
@@ -196,10 +196,10 @@ export default function HeroSection() {
             <div className="flex items-start gap-2.5 rounded-xl border border-[#E5D7BA] bg-white p-3.5 shadow-xs">
               <Scissors className="mt-0.5 h-4 w-4 shrink-0 text-[#007889]" />
               <div>
-                <h3 className="text-xs font-bold text-[#0F1D3A]">
+                <h3 className="text-xs font-bold text-[#4A2D19]">
                   {HERO_DATA.floatingCards[1].title}
                 </h3>
-                <p className="mt-0.5 text-[11px] text-[#263754]">
+                <p className="mt-0.5 text-[11px] text-[#5E3C26]">
                   {HERO_DATA.floatingCards[1].description}
                 </p>
               </div>
@@ -208,14 +208,14 @@ export default function HeroSection() {
               <ScanLine className="mt-0.5 h-4 w-4 shrink-0 text-[#007889]" />
               <div>
                 <div className="flex items-center gap-1.5">
-                  <h3 className="text-xs font-bold text-[#0F1D3A]">
+                  <h3 className="text-xs font-bold text-[#4A2D19]">
                     {HERO_DATA.floatingCards[2].title}
                   </h3>
                   <span className="rounded-full bg-[#2FAF8E]/15 px-1.5 py-0.5 text-[9px] font-bold text-[#007889]">
                     {HERO_DATA.floatingCards[2].badge}
                   </span>
                 </div>
-                <p className="mt-0.5 text-[11px] text-[#263754]">
+                <p className="mt-0.5 text-[11px] text-[#5E3C26]">
                   {HERO_DATA.floatingCards[2].description}
                 </p>
               </div>

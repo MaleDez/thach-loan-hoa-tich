@@ -62,7 +62,7 @@ export default function CartPage() {
   };
 
   return (
-    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#0F1D3A]">
+    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#4A2D19]">
       <BreadcrumbBar
         items={[
           { label: 'Cửa hàng', path: '/shop' },
@@ -80,7 +80,7 @@ export default function CartPage() {
             <button
               type="button"
               onClick={() => showToast('Đã đồng bộ giỏ hàng mới nhất.')}
-              className="mt-3 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#DDD0B4] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0F1D3A] shadow-2xs transition-colors hover:border-[#007889] hover:text-[#007889]"
+              className="mt-3 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#DDD0B4] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#4A2D19] shadow-2xs transition-colors hover:border-[#007889] hover:text-[#007889]"
             >
               <RefreshCw className="h-3.5 w-3.5" />
               <span>Cập nhật giỏ</span>
@@ -97,10 +97,10 @@ export default function CartPage() {
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#F4EBCE] text-[#007889]">
                   <ShoppingBag className="h-7 w-7" />
                 </div>
-                <h2 className="mt-4 font-display text-xl font-bold text-[#0F1D3A]">
+                <h2 className="mt-4 font-display text-xl font-bold text-[#CA431C]">
                   Giỏ hàng của bạn đang trống
                 </h2>
-                <p className="mx-auto mt-1.5 max-w-md text-xs leading-relaxed text-[#263754]">
+                <p className="mx-auto mt-1.5 max-w-md text-xs leading-relaxed text-[#5E3C26]">
                   Khám phá hai ấn bản sách Pop-up Thạch Loan Hoa Tích hoặc thêm các vật phẩm trưng bày bên dưới vào bộ sưu tập.
                 </p>
                 <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -165,7 +165,7 @@ export default function CartPage() {
                                   {item.edition}
                                 </p>
                                 <Link to={`/product/${item.id}`}>
-                                  <h2 className="mt-0.5 font-display text-lg font-bold text-[#0F1D3A] transition-colors hover:text-[#CA431C] sm:text-xl">
+                                  <h2 className="mt-0.5 font-display text-lg font-bold text-[#CA431C] transition-colors hover:text-[#007889] sm:text-xl">
                                     {item.fullName || meta.fullName || item.name}
                                   </h2>
                                 </Link>
@@ -175,7 +175,7 @@ export default function CartPage() {
                                 type="button"
                                 onClick={() => removeFromCart(item.id)}
                                 aria-label={`Xóa ${item.name}`}
-                                className="cursor-pointer rounded-full p-1.5 text-[#5A6D8C] transition-colors hover:bg-[#CA431C]/10 hover:text-[#CA431C]"
+                                className="cursor-pointer rounded-full p-1.5 text-[#8C6D53] transition-colors hover:bg-[#CA431C]/10 hover:text-[#CA431C]"
                               >
                                 <Trash2 className="h-4 w-4" />
                               </button>
@@ -183,12 +183,12 @@ export default function CartPage() {
 
                             {/* Specs */}
                             {specs.length > 0 && (
-                              <ul className="mt-3 space-y-1.5 text-xs text-[#263754]">
+                              <ul className="mt-3 space-y-1.5 text-xs text-[#5E3C26]">
                                 {specs.map((sp) => (
                                   <li key={sp.label} className="flex items-start gap-2">
                                     <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#CA431C]" />
                                     <span>
-                                      <strong className="font-semibold text-[#0F1D3A]">
+                                      <strong className="font-semibold text-[#4A2D19]">
                                         {sp.label}:
                                       </strong>{' '}
                                       {sp.value}
@@ -210,13 +210,13 @@ export default function CartPage() {
                           {/* Quantity & Price Row */}
                           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#F0E6CE] pt-3.5">
                             <div className="flex items-center gap-2.5">
-                              <span className="text-xs text-[#3B4E6E]">Số lượng:</span>
+                              <span className="text-xs text-[#7A563C]">Số lượng:</span>
                               <div className="inline-flex items-center rounded-full border border-[#D8CCB0] bg-[#FAF5E6]">
                                 <button
                                   type="button"
                                   onClick={() => updateQuantity(item.id, -1)}
                                   aria-label="Giảm số lượng"
-                                  className="cursor-pointer px-2.5 py-1 text-[#0F1D3A] hover:text-[#CA431C]"
+                                  className="cursor-pointer px-2.5 py-1 text-[#4A2D19] hover:text-[#CA431C]"
                                 >
                                   <Minus className="h-3 w-3" />
                                 </button>
@@ -227,7 +227,7 @@ export default function CartPage() {
                                   type="button"
                                   onClick={() => updateQuantity(item.id, 1)}
                                   aria-label="Tăng số lượng"
-                                  className="cursor-pointer px-2.5 py-1 text-[#0F1D3A] hover:text-[#CA431C]"
+                                  className="cursor-pointer px-2.5 py-1 text-[#4A2D19] hover:text-[#CA431C]"
                                 >
                                   <Plus className="h-3 w-3" />
                                 </button>
@@ -237,7 +237,7 @@ export default function CartPage() {
                             <div className="text-right">
                               {hasDiscount && (
                                 <div className="flex items-center justify-end gap-1.5 text-[11px]">
-                                  <span className="text-[#5A6D8C] line-through">
+                                  <span className="text-[#8C6D53] line-through">
                                     {formatVND(origPrice * item.quantity)}
                                   </span>
                                   {discountPct && (
@@ -269,10 +269,10 @@ export default function CartPage() {
                       <Gift className="h-4 w-4" />
                     </div>
                     <div>
-                      <h2 className="font-display text-base font-bold text-[#0F1D3A]">
+                      <h2 className="font-display text-base font-bold text-[#CA431C]">
                         Bộ Quà Tặng (Đi Kèm Miễn Phí)
                       </h2>
-                      <p className="text-[11px] text-[#3B4E6E]">
+                      <p className="text-[11px] text-[#7A563C]">
                         Dành riêng cho {RELEASE_STATUS.total} bản đầu, giá trị lên tới 450.000 VNĐ
                       </p>
                     </div>
@@ -296,10 +296,10 @@ export default function CartPage() {
                         )}
                       </div>
                       <div>
-                        <p className="text-xs font-bold text-[#0F1D3A]">
+                        <p className="text-xs font-bold text-[#4A2D19]">
                           {gift.title}
                         </p>
-                        <p className="mt-0.5 text-[11px] leading-snug text-[#263754]">
+                        <p className="mt-0.5 text-[11px] leading-snug text-[#5E3C26]">
                           {gift.desc}
                         </p>
                       </div>
@@ -313,10 +313,10 @@ export default function CartPage() {
             <section className="card-ceramic-shadow rounded-2xl border border-[#E5D7BA] bg-white p-5 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h2 className="font-display text-lg font-bold text-[#0F1D3A]">
+                  <h2 className="font-display text-lg font-bold text-[#CA431C]">
                     Vật phẩm trưng bày
                   </h2>
-                  <p className="text-[11px] text-[#3B4E6E]">
+                  <p className="text-[11px] text-[#7A563C]">
                     Các chi tiết chế tác mẫu &amp; gốm đồng bộ Không gian Thưởng lãm
                   </p>
                 </div>
@@ -346,10 +346,10 @@ export default function CartPage() {
                           className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                       </Link>
-                      <h3 className="mt-2.5 line-clamp-2 text-xs font-bold leading-snug text-[#0F1D3A]">
+                      <h3 className="mt-2.5 line-clamp-2 text-xs font-bold leading-snug text-[#007889]">
                         {addon.name}
                       </h3>
-                      <p className="mt-1 line-clamp-2 text-[11px] leading-snug text-[#3B4E6E]">
+                      <p className="mt-1 line-clamp-2 text-[11px] leading-snug text-[#7A563C]">
                         {addon.shopDesc}
                       </p>
                     </div>
@@ -361,7 +361,7 @@ export default function CartPage() {
                       <button
                         type="button"
                         onClick={() => addToCart(addon, 1)}
-                        className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#D8CCB0] bg-white px-2.5 py-1 text-[11px] font-semibold text-[#0F1D3A] transition-colors hover:border-[#CA431C] hover:bg-[#CA431C] hover:text-white"
+                        className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#D8CCB0] bg-white px-2.5 py-1 text-[11px] font-semibold text-[#4A2D19] transition-colors hover:border-[#CA431C] hover:bg-[#CA431C] hover:text-white"
                       >
                         <Plus className="h-3 w-3" />
                         <span>Thêm</span>
@@ -376,12 +376,12 @@ export default function CartPage() {
             <section className="card-ceramic-shadow rounded-2xl border border-[#E5D7BA] bg-white p-5 sm:p-6">
               <label
                 htmlFor="cart-order-note"
-                className="flex items-center gap-2 font-display text-sm font-bold text-[#0F1D3A]"
+                className="flex items-center gap-2 font-display text-sm font-bold text-[#4A2D19]"
               >
                 <Sparkles className="h-4 w-4 text-[#CA431C]" />
                 <span>Ghi Chú Đặt Hàng &amp; Yêu Cầu Đặc Biệt</span>
               </label>
-              <p className="mt-1 text-[11px] text-[#3B4E6E]">
+              <p className="mt-1 text-[11px] text-[#7A563C]">
                 Ví dụ: Yêu cầu khắc tên người tặng, thời gian nhận ấn phẩm vào dịp lễ hội, hoặc chữ ký chúc mừng...
               </p>
               <textarea
@@ -390,7 +390,7 @@ export default function CartPage() {
                 value={orderNote}
                 onChange={(e) => setOrderNote(e.target.value)}
                 placeholder="Vui lòng để lại lưu ý đặc biệt cho xưởng hoàn thiện tác phẩm của bạn..."
-                className="mt-3 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/70 p-3.5 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:bg-white focus:outline-none"
+                className="mt-3 w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/70 p-3.5 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:border-[#007889] focus:bg-white focus:outline-none"
               />
             </section>
           </div>
@@ -398,23 +398,23 @@ export default function CartPage() {
           {/* Right Column: Order Summary */}
           <aside className="space-y-5 lg:sticky lg:top-24 lg:col-span-4">
             <div className="card-ceramic-shadow rounded-2xl border border-[#E5D7BA] bg-white p-6">
-              <h2 className="font-display text-xl font-bold text-[#0F1D3A]">
+              <h2 className="font-display text-xl font-bold text-[#CA431C]">
                 Tóm Tắt Đơn Hàng
               </h2>
-              <p className="mt-0.5 text-[11px] text-[#3B4E6E]">
+              <p className="mt-0.5 text-[11px] text-[#7A563C]">
                 Hội đồng phát hành ấn bản số 1
               </p>
 
               <div className="mt-5 space-y-2.5 border-t border-[#EFE5CC] pt-4 text-xs">
-                <div className="flex items-center justify-between text-[#263754]">
+                <div className="flex items-center justify-between text-[#5E3C26]">
                   <span>Tạm tính ({totalCount} sản phẩm)</span>
-                  <span className="font-semibold text-[#0F1D3A]">
+                  <span className="font-semibold text-[#4A2D19]">
                     {formatVND(totalPrice)}
                   </span>
                 </div>
 
                 {earlyBirdSavings > 0 && (
-                  <div className="flex items-center justify-between text-[#263754]">
+                  <div className="flex items-center justify-between text-[#5E3C26]">
                     <span className="inline-flex items-center gap-1">
                       <Tag className="h-3 w-3 text-[#CA431C]" />
                       Tiết kiệm mở bán sớm
@@ -426,7 +426,7 @@ export default function CartPage() {
                 )}
 
                 {hasLimitedBoxset && (
-                  <div className="flex items-center justify-between text-[#263754]">
+                  <div className="flex items-center justify-between text-[#5E3C26]">
                     <span>Bộ quà tặng đi kèm</span>
                     <span className="font-semibold text-[#007889]">
                       Miễn phí (0 VNĐ)
@@ -434,7 +434,7 @@ export default function CartPage() {
                   </div>
                 )}
 
-                <div className="flex items-center justify-between text-[#263754]">
+                <div className="flex items-center justify-between text-[#5E3C26]">
                   <span>Vận chuyển bảo đảm di sản</span>
                   <span className="font-semibold text-[#1F8A6B]">Miễn phí</span>
                 </div>
@@ -467,7 +467,7 @@ export default function CartPage() {
               <form onSubmit={handleApplyPromo} className="mt-4">
                 <label
                   htmlFor="cart-promo"
-                  className="block text-[11px] font-semibold text-[#263754]"
+                  className="block text-[11px] font-semibold text-[#5E3C26]"
                 >
                   Nhập mã tri ân bảo trợ (gợi ý: CHOLON2026)
                 </label>
@@ -478,11 +478,11 @@ export default function CartPage() {
                     value={promoInput}
                     onChange={(e) => setPromoInput(e.target.value)}
                     placeholder="Mã coupon hoặc thẻ hội viên..."
-                    className="w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/70 px-3 py-2 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-[#DDD0B4] bg-[#FAF5E6]/70 px-3 py-2 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:border-[#007889] focus:bg-white focus:outline-none"
                   />
                   <button
                     type="submit"
-                    className="shrink-0 cursor-pointer rounded-xl border border-[#D8CCB0] bg-[#FAF5E6] px-3.5 py-2 text-xs font-bold text-[#0F1D3A] transition-colors hover:border-[#007889] hover:text-[#007889]"
+                    className="shrink-0 cursor-pointer rounded-xl border border-[#D8CCB0] bg-[#FAF5E6] px-3.5 py-2 text-xs font-bold text-[#4A2D19] transition-colors hover:border-[#007889] hover:text-[#007889]"
                   >
                     Áp dụng
                   </button>
@@ -492,14 +492,14 @@ export default function CartPage() {
               {/* Grand Total */}
               <div className="mt-5 border-t border-[#EFE5CC] pt-4">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-sm font-bold text-[#0F1D3A]">
+                  <span className="text-sm font-bold text-[#4A2D19]">
                     Tổng Thanh Toán:
                   </span>
                   <span className="font-display text-2xl font-bold text-[#CA431C]">
                     {formatVND(finalTotal)}
                   </span>
                 </div>
-                <p className="mt-1 text-[10px] text-[#3B4E6E]">
+                <p className="mt-1 text-[10px] text-[#7A563C]">
                   Đã bao gồm thuế VAT &amp; bảo hiểm nguyên vẹn mẫu gốm
                 </p>
               </div>
@@ -520,7 +520,7 @@ export default function CartPage() {
 
                 <Link
                   to="/shop"
-                  className="inline-flex w-full items-center justify-center gap-1.5 rounded-full py-2 text-xs font-semibold text-[#263754] transition-colors hover:text-[#007889]"
+                  className="inline-flex w-full items-center justify-center gap-1.5 rounded-full py-2 text-xs font-semibold text-[#5E3C26] transition-colors hover:text-[#007889]"
                 >
                   <ArrowLeft className="h-3.5 w-3.5" />
                   <span>Tiếp tục xem sách</span>
@@ -535,7 +535,7 @@ export default function CartPage() {
                 <span>BẢO CHỨNG CHẤT LƯỢNG DỰ ÁN</span>
               </p>
 
-              <ul className="mt-3.5 space-y-2.5 text-[11px] leading-relaxed text-[#0F1D3A]">
+              <ul className="mt-3.5 space-y-2.5 text-[11px] leading-relaxed text-[#4A2D19]">
                 <li className="flex items-start gap-2">
                   <RefreshCw className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#CA431C]" />
                   <span>

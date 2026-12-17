@@ -70,8 +70,8 @@ function createPageElement(page, isUnlocked) {
           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         </div>
         <p class="mt-3 text-[11px] font-bold uppercase tracking-[0.14em] text-[#008A98]">${page.chapter}</p>
-        <p class="mt-1 font-display text-base font-bold text-[#0F1D3A]">${page.label}</p>
-        <p class="mt-1 text-[11px] text-[#3B4E6E]">Nội dung dành riêng cho ấn bản chính thức</p>
+        <p class="mt-1 font-display text-base font-bold text-[#4A2D19]">${page.label}</p>
+        <p class="mt-1 text-[11px] text-[#7A563C]">Nội dung dành riêng cho ấn bản chính thức</p>
       </div>
     `;
     el.appendChild(locked);
@@ -225,7 +225,7 @@ const BookFlipbook = forwardRef(function BookFlipbook(
         onClick={() => pageFlipInstanceRef.current?.flipPrev('bottom')}
         disabled={currentPage <= 0}
         aria-label="Trang trước"
-        className="absolute top-1/2 left-2 z-20 flex h-11 w-11 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[#DFCEAA] bg-[#FFF8ED]/95 text-[#0F1D3A] shadow-md backdrop-blur-xs transition-all hover:border-[#C94420] hover:bg-[#C94420] hover:text-white disabled:pointer-events-none disabled:opacity-30 sm:left-4 sm:h-12 sm:w-12"
+        className="absolute top-1/2 left-2 z-20 flex h-11 w-11 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[#DFCEAA] bg-[#FFF8ED]/95 text-[#4A2D19] shadow-md backdrop-blur-xs transition-all hover:border-[#C94420] hover:bg-[#C94420] hover:text-white disabled:pointer-events-none disabled:opacity-30 sm:left-4 sm:h-12 sm:w-12"
       >
         <ChevronLeft className="h-5 w-5" />
       </button>
@@ -238,7 +238,7 @@ const BookFlipbook = forwardRef(function BookFlipbook(
         }}
         disabled={currentPage >= maxAllowedIndex}
         aria-label="Trang sau"
-        className="absolute top-1/2 right-2 z-20 flex h-11 w-11 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[#DFCEAA] bg-[#FFF8ED]/95 text-[#0F1D3A] shadow-md backdrop-blur-xs transition-all hover:border-[#C94420] hover:bg-[#C94420] hover:text-white disabled:pointer-events-none disabled:opacity-30 sm:right-4 sm:h-12 sm:w-12"
+        className="absolute top-1/2 right-2 z-20 flex h-11 w-11 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[#DFCEAA] bg-[#FFF8ED]/95 text-[#4A2D19] shadow-md backdrop-blur-xs transition-all hover:border-[#C94420] hover:bg-[#C94420] hover:text-white disabled:pointer-events-none disabled:opacity-30 sm:right-4 sm:h-12 sm:w-12"
       >
         <ChevronRight className="h-5 w-5" />
       </button>
@@ -295,7 +295,7 @@ const BookFlipbook = forwardRef(function BookFlipbook(
                   Bạn đã khám phá hết phần{' '}
                   <span className="whitespace-nowrap">đọc thử miễn phí.</span>
                 </h3>
-                <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-balance text-[#263754] sm:text-[13px]">
+                <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-balance text-[#5E3C26] sm:text-[13px]">
                   Đặt mua Thạch Loan Hoa Tích để tiếp tục hành trình khám phá những câu chuyện di sản.
                 </p>
 
@@ -324,7 +324,7 @@ const BookFlipbook = forwardRef(function BookFlipbook(
       </div>
 
       {/* Subtle corner drag hint */}
-      <p className="relative z-10 mt-5 text-center text-[11px] font-medium text-[#3B4E6E]">
+      <p className="relative z-10 mt-5 text-center text-[11px] font-medium text-[#7A563C]">
         {isPortrait
           ? 'Vuốt trái/phải hoặc chạm vào góc trang để lật sách'
           : 'Kéo góc trang sách bằng chuột, dùng phím mũi tên ← → hoặc bấm nút hai bên để lật trang'}

@@ -26,7 +26,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-[#E7DCC0] text-[#0F1D3A]">
+    <footer className="relative bg-[#E7DCC0] text-[#4A2D19]">
       {/* Top heritage multi-tone ceramic border */}
       <div className="h-2.5 w-full bg-gradient-to-r from-[#CA431C] via-[#007889] via-50% to-[#1B3F8D]" />
 
@@ -41,7 +41,7 @@ export default function Footer() {
                 className="h-24 w-auto object-contain sm:h-28"
               />
             </Link>
-            <p className="mt-3 max-w-[270px] text-[13px] leading-[1.65] text-[#263754]">
+            <p className="mt-3 max-w-[270px] text-[13px] leading-[1.65] text-[#5E3C26]">
               {FOOTER_DATA.description}
             </p>
           </div>
@@ -56,7 +56,7 @@ export default function Footer() {
                 <li key={link.path}>
                   <Link
                     to={link.path}
-                    className="text-[13px] text-[#263754] transition-colors hover:text-[#CA431C]"
+                    className="text-[13px] text-[#5E3C26] transition-colors hover:text-[#CA431C]"
                   >
                     {link.label}
                   </Link>
@@ -74,7 +74,7 @@ export default function Footer() {
               {FOOTER_DATA.partners.map((partner) => (
                 <li
                   key={partner}
-                  className="flex items-start gap-2 text-[13px] text-[#263754]"
+                  className="flex items-start gap-2 text-[13px] text-[#5E3C26]"
                 >
                   <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#CA431C]" />
                   <span>{partner}</span>
@@ -88,7 +88,7 @@ export default function Footer() {
             <h3 className="text-[13px] font-bold uppercase tracking-[0.06em] text-[#007889]">
               {FOOTER_DATA.newsletterTitle}
             </h3>
-            <p className="mt-4 text-[13px] leading-[1.6] text-[#263754]">
+            <p className="mt-4 text-[13px] leading-[1.6] text-[#5E3C26]">
               {FOOTER_DATA.newsletterDesc}
             </p>
             <form
@@ -101,7 +101,7 @@ export default function Footer() {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Email"
                 aria-label="Email nhận bản tin di sản"
-                className="w-full min-w-0 bg-transparent text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:outline-none"
+                className="w-full min-w-0 bg-transparent text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:outline-none"
               />
               <button
                 type="submit"
@@ -111,7 +111,7 @@ export default function Footer() {
                 <ArrowRight className="h-3 w-3" />
               </button>
             </form>
-            <p className="mt-2 text-[10px] text-[#3B4E6E]">
+            <p className="mt-2 text-[10px] text-[#7A563C]">
               Bảo mật thông tin - Gửi thư thông báo khi ra mắt
             </p>
           </div>
@@ -132,7 +132,7 @@ export default function Footer() {
         />
 
         {/* Copyright & Policy row */}
-        <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-4 py-2 text-xs font-semibold text-[#0F1D3A] sm:flex-row sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-4 py-2 text-xs font-semibold text-[#4A2D19] sm:flex-row sm:px-6 lg:px-8">
           <p>{FOOTER_DATA.copyright}</p>
           <div className="flex items-center gap-6">
             <button

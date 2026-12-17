@@ -73,7 +73,7 @@ export default function ShopPage() {
   };
 
   return (
-    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#0F1D3A]">
+    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#4A2D19]">
       <BreadcrumbBar items={[{ label: 'Cửa hàng' }]} />
 
       <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-10 lg:px-8">
@@ -91,7 +91,7 @@ export default function ShopPage() {
             <span className="inline-flex items-center rounded-full border border-[#CA431C]/25 bg-[#CA431C]/12 px-3 py-1 text-[11px] font-bold text-[#CA431C]">
               {RELEASE_STATUS.batch}
             </span>
-            <span className="text-[#263754]">
+            <span className="text-[#5E3C26]">
               Còn{' '}
               <strong className="font-bold text-[#CA431C]">
                 {RELEASE_STATUS.remaining} / {RELEASE_STATUS.total}
@@ -118,8 +118,8 @@ export default function ShopPage() {
                   onClick={() => handleCategoryChange(cat.id)}
                   className={`cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-all ${
                     isActive
-                      ? 'bg-white text-[#0F1D3A] shadow-xs'
-                      : 'text-[#3B4E6E] hover:text-[#0F1D3A]'
+                      ? 'bg-white text-[#4A2D19] shadow-xs'
+                      : 'text-[#7A563C] hover:text-[#4A2D19]'
                   }`}
                 >
                   {cat.label}
@@ -130,14 +130,14 @@ export default function ShopPage() {
 
           <div className="flex flex-wrap items-center gap-2.5">
             <div className="relative flex-1 sm:w-56 sm:flex-initial">
-              <Search className="pointer-events-none absolute top-1/2 left-3.5 h-3.5 w-3.5 -translate-y-1/2 text-[#5A6D8C]" />
+              <Search className="pointer-events-none absolute top-1/2 left-3.5 h-3.5 w-3.5 -translate-y-1/2 text-[#8C6D53]" />
               <input
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Tìm ấn phẩm, phụ kiện..."
                 aria-label="Tìm kiếm ấn phẩm"
-                className="w-full rounded-full border border-[#DDD0B4] bg-white py-2 pr-3.5 pl-9 text-xs text-[#0F1D3A] placeholder:text-[#5A6D8C] focus:border-[#007889] focus:outline-none"
+                className="w-full rounded-full border border-[#DDD0B4] bg-white py-2 pr-3.5 pl-9 text-xs text-[#4A2D19] placeholder:text-[#8C6D53] focus:border-[#007889] focus:outline-none"
               />
             </div>
 
@@ -145,7 +145,7 @@ export default function ShopPage() {
               value={sortOrder}
               onChange={(e) => setSortOrder(e.target.value)}
               aria-label="Sắp xếp theo giá"
-              className="cursor-pointer rounded-full border border-[#DDD0B4] bg-white px-4 py-2 text-xs font-medium text-[#0F1D3A] focus:border-[#007889] focus:outline-none"
+              className="cursor-pointer rounded-full border border-[#DDD0B4] bg-white px-4 py-2 text-xs font-medium text-[#4A2D19] focus:border-[#007889] focus:outline-none"
             >
               <option value="featured">Sắp xếp: Nổi bật</option>
               <option value="price-asc">Giá: Thấp đến cao</option>
@@ -157,10 +157,10 @@ export default function ShopPage() {
         {/* Product Grid */}
         {filteredProducts.length === 0 ? (
           <div className="mt-12 rounded-2xl border border-[#E5D7BA] bg-white/80 p-10 text-center">
-            <p className="font-display text-lg font-bold text-[#0F1D3A]">
+            <p className="font-display text-lg font-bold text-[#4A2D19]">
               Không tìm thấy ấn phẩm phù hợp
             </p>
-            <p className="mt-1 text-xs text-[#3B4E6E]">
+            <p className="mt-1 text-xs text-[#7A563C]">
               Hãy thử chọn danh mục "Tất cả" hoặc xóa từ khóa tìm kiếm.
             </p>
             <button
@@ -205,7 +205,7 @@ export default function ShopPage() {
                     <button
                       type="button"
                       onClick={() => handleOpenQuickView(product)}
-                      className="absolute right-2.5 bottom-2.5 inline-flex cursor-pointer items-center gap-1 rounded-full bg-white/92 px-3 py-1.5 text-[11px] font-semibold text-[#0F1D3A] opacity-95 shadow-sm backdrop-blur-xs transition-all hover:bg-[#007889] hover:text-white md:opacity-0 md:group-hover:opacity-100"
+                      className="absolute right-2.5 bottom-2.5 inline-flex cursor-pointer items-center gap-1 rounded-full bg-white/92 px-3 py-1.5 text-[11px] font-semibold text-[#4A2D19] opacity-95 shadow-sm backdrop-blur-xs transition-all hover:bg-[#007889] hover:text-white md:opacity-0 md:group-hover:opacity-100"
                     >
                       <Eye className="h-3.5 w-3.5" />
                       <span>Xem nhanh</span>
@@ -214,7 +214,7 @@ export default function ShopPage() {
 
                   {/* Title & Desc */}
                   <div className="mt-4 px-1">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#3B4E6E]">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#7A563C]">
                       {product.edition}
                     </p>
                     <Link to={`/product/${product.id}`}>
@@ -222,7 +222,7 @@ export default function ShopPage() {
                         {product.name}
                       </h2>
                     </Link>
-                    <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#263754]">
+                    <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#5E3C26]">
                       {product.shopDesc || product.shortDesc}
                     </p>
                   </div>
@@ -235,7 +235,7 @@ export default function ShopPage() {
                       {product.priceFormatted}
                     </span>
                     {product.originalPrice > product.price && (
-                      <span className="ml-2 text-[11px] text-[#5A6D8C] line-through">
+                      <span className="ml-2 text-[11px] text-[#8C6D53] line-through">
                         {formatVND(product.originalPrice)}
                       </span>
                     )}
@@ -247,7 +247,7 @@ export default function ShopPage() {
                       addToCart(product, 1);
                       openDrawer();
                     }}
-                    className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#D8CCB0] bg-[#FAF5E6] px-3.5 py-1.5 text-xs font-semibold text-[#0F1D3A] transition-colors hover:border-[#CA431C] hover:bg-[#CA431C] hover:text-white"
+                    className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#D8CCB0] bg-[#FAF5E6] px-3.5 py-1.5 text-xs font-semibold text-[#4A2D19] transition-colors hover:border-[#CA431C] hover:bg-[#CA431C] hover:text-white"
                   >
                     <Plus className="h-3.5 w-3.5" />
                     <span>Thêm</span>
@@ -279,7 +279,7 @@ export default function ShopPage() {
               <button
                 onClick={() => setQuickViewProduct(null)}
                 aria-label="Đóng xem nhanh"
-                className="absolute top-3.5 right-3.5 z-10 cursor-pointer rounded-full bg-white/90 p-1.5 text-[#263754] shadow-xs hover:text-[#CA431C]"
+                className="absolute top-3.5 right-3.5 z-10 cursor-pointer rounded-full bg-white/90 p-1.5 text-[#5E3C26] shadow-xs hover:text-[#CA431C]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -297,7 +297,7 @@ export default function ShopPage() {
                   <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#007889]">
                     {quickViewProduct.edition}
                   </p>
-                  <h3 className="mt-1 font-display text-xl font-bold text-[#0F1D3A]">
+                  <h3 className="mt-1 font-display text-xl font-bold text-[#007889]">
                     {quickViewProduct.fullName || quickViewProduct.name}
                   </h3>
                   <div className="mt-2 flex items-baseline gap-2.5">
@@ -305,12 +305,12 @@ export default function ShopPage() {
                       {quickViewProduct.priceFormatted}
                     </span>
                     {quickViewProduct.originalPrice > quickViewProduct.price && (
-                      <span className="text-xs text-[#5A6D8C] line-through">
+                      <span className="text-xs text-[#8C6D53] line-through">
                         {formatVND(quickViewProduct.originalPrice)}
                       </span>
                     )}
                   </div>
-                  <p className="mt-3 text-xs leading-relaxed text-[#263754]">
+                  <p className="mt-3 text-xs leading-relaxed text-[#5E3C26]">
                     {quickViewProduct.shortDesc}
                   </p>
 
@@ -319,7 +319,7 @@ export default function ShopPage() {
                       {quickViewProduct.features.map((feat) => (
                         <li
                           key={feat}
-                          className="flex items-start gap-2 text-[11px] text-[#0F1D3A]"
+                          className="flex items-start gap-2 text-[11px] text-[#4A2D19]"
                         >
                           <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#007889]" />
                           <span>{feat}</span>
@@ -335,7 +335,7 @@ export default function ShopPage() {
                       <button
                         type="button"
                         onClick={() => setQuickQty((q) => Math.max(1, q - 1))}
-                        className="cursor-pointer px-2 text-sm font-bold text-[#0F1D3A]"
+                        className="cursor-pointer px-2 text-sm font-bold text-[#4A2D19]"
                       >
                         -
                       </button>
@@ -345,7 +345,7 @@ export default function ShopPage() {
                       <button
                         type="button"
                         onClick={() => setQuickQty((q) => q + 1)}
-                        className="cursor-pointer px-2 text-sm font-bold text-[#0F1D3A]"
+                        className="cursor-pointer px-2 text-sm font-bold text-[#4A2D19]"
                       >
                         +
                       </button>

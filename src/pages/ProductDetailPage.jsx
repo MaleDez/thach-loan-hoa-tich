@@ -25,7 +25,7 @@ export default function ProductDetailPage() {
   const related = ALL_PRODUCTS.filter((p) => p.id !== product.id).slice(0, 3);
 
   return (
-    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#0F1D3A]">
+    <div className="paper-texture min-h-[75vh] bg-[#FAF5E6] pb-20 text-[#4A2D19]">
       <BreadcrumbBar
         items={[
           { label: 'Cửa hàng', path: '/shop' },
@@ -83,13 +83,13 @@ export default function ProductDetailPage() {
                 {product.priceFormatted}
               </span>
               {product.originalPrice > product.price && (
-                <span className="text-sm text-[#5A6D8C] line-through">
+                <span className="text-sm text-[#8C6D53] line-through">
                   {formatVND(product.originalPrice)}
                 </span>
               )}
             </div>
 
-            <p className="mt-4 text-sm leading-relaxed text-[#263754]">
+            <p className="mt-4 text-sm leading-relaxed text-[#5E3C26]">
               {product.shortDesc}
             </p>
 
@@ -98,7 +98,7 @@ export default function ProductDetailPage() {
                 {product.features.map((feat) => (
                   <li
                     key={feat}
-                    className="flex items-start gap-2.5 text-xs text-[#0F1D3A]"
+                    className="flex items-start gap-2.5 text-xs text-[#4A2D19]"
                   >
                     <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#007889]/12 text-[#007889]">
                       <Check className="h-3 w-3 stroke-[2.5]" />
@@ -114,7 +114,7 @@ export default function ProductDetailPage() {
                 <button
                   type="button"
                   onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                  className="cursor-pointer px-2.5 text-[#0F1D3A] hover:text-[#CA431C]"
+                  className="cursor-pointer px-2.5 text-[#4A2D19] hover:text-[#CA431C]"
                   aria-label="Giảm số lượng"
                 >
                   <Minus className="h-3.5 w-3.5" />
@@ -125,7 +125,7 @@ export default function ProductDetailPage() {
                 <button
                   type="button"
                   onClick={() => setQuantity((q) => q + 1)}
-                  className="cursor-pointer px-2.5 text-[#0F1D3A] hover:text-[#CA431C]"
+                  className="cursor-pointer px-2.5 text-[#4A2D19] hover:text-[#CA431C]"
                   aria-label="Tăng số lượng"
                 >
                   <Plus className="h-3.5 w-3.5" />
@@ -160,7 +160,7 @@ export default function ProductDetailPage() {
 
         {/* Related Products */}
         <section className="mt-16 border-t border-[#E5D7BA] pt-12">
-          <h2 className="font-display text-2xl font-bold text-[#0F1D3A]">
+          <h2 className="font-display text-2xl font-bold text-[#CA431C]">
             Ấn phẩm &amp; Vật phẩm liên quan
           </h2>
           <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-3">
@@ -180,7 +180,7 @@ export default function ProductDetailPage() {
                 <p className="mt-3 text-[10px] font-bold uppercase tracking-wider text-[#007889]">
                   {item.edition}
                 </p>
-                <h3 className="mt-0.5 font-display text-base font-bold text-[#0F1D3A] group-hover:text-[#CA431C]">
+                <h3 className="mt-0.5 font-display text-base font-bold text-[#007889] group-hover:text-[#CA431C]">
                   {item.name}
                 </h3>
                 <p className="mt-1 font-display text-sm font-bold text-[#CA431C]">
